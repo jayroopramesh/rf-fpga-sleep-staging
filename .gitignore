@@ -1,0 +1,7 @@
+results/cache/
+*.pkl
+data/*.csv
+__pycache__/
+.venv/
+rtl_sim/
+.DS_Store

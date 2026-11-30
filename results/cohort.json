@@ -1,0 +1,26 @@
+{
+ "epochs": 2094416,
+ "participants": 1121,
+ "recordings": 2531,
+ "participants_2plus_visits": 751,
+ "visits_hist": {
+  "1": 370,
+  "2": 207,
+  "3": 431,
+  "4": 111,
+  "5": 2
+ },
+ "ahi_mean": 12.0,
+ "ahi_sd": 14.9,
+ "ahi_median": 6.4,
+ "pct_nights_ahi_ge5": 56.5,
+ "pct_ge15": 26.7,
+ "pct_ge30": 10.4,
+ "stage_counts": {
+  "0": 353108,
+  "1": 208242,
+  "2": 1125022,
+  "3": 124114,
+  "4": 283930
+ }
+}

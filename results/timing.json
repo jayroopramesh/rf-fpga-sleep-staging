@@ -1,0 +1,21 @@
+{
+ "host": "arm",
+ "cpu": "Apple M5 Max",
+ "python": "3.11.16",
+ "feature_extraction_s": [
+  0.011795833001087885,
+  0.012184962202445604
+ ],
+ "n_features_extracted": 55,
+ "rf_hw_single_predict_s": [
+  0.00019949999841628596,
+  0.00023338604514719913
+ ],
+ "rf_hw_batch_per_epoch_s": 3.2937500000116416e-07,
+ "rf_hw_python_walk_s": [
+  2.0167004549875855e-05,
+  2.0749997929669917e-05
+ ],
+ "fpga_period_s": 8.70170553428472e-09,
+ "rf_hw_speedup_vs_fpga_single": 22926.539817999583
+}

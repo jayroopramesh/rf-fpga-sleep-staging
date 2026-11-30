@@ -1,0 +1,10691 @@
+{
+ "split": {
+  "participants_per_fold": [
+   224,
+   222,
+   227,
+   224,
+   224
+  ],
+  "epochs_per_fold": [
+   419062,
+   418484,
+   419091,
+   418661,
+   419118
+  ],
+  "class_share_per_fold": [
+   [
+    70541,
+    41641,
+    225207,
+    24815,
+    56858
+   ],
+   [
+    70617,
+    41622,
+    224573,
+    24830,
+    56842
+   ],
+   [
+    70543,
+    41664,
+    225372,
+    24804,
+    56708
+   ],
+   [
+    70704,
+    41613,
+    224698,
+    24873,
+    56773
+   ],
+   [
+    70703,
+    41702,
+    225172,
+    24792,
+    56749
+   ]
+  ]
+ },
+ "n_epochs": 2094416,
+ "n_participants": 1121,
+ "seed": 42,
+ "k_features": 24,
+ "n_boot": 1000,
+ "feature_selection": {
+  "2class": {
+   "selection_frequency": {
+    "higuchi": 5,
+    "hjorthmobility": 5,
+    "permen": 5,
+    "dfa": 5,
+    "hjorthcomplexity": 5,
+    "alpha_rms": 5,
+    "alpha_n25": 5,
+    "spectral_welch": 5,
+    "alpha_n75": 5,
+    "alpha_std": 5,
+    "katz": 5,
+    "beta_n75": 5,
+    "beta_n25": 5,
+    "beta_std": 5,
+    "theta_std": 5,
+    "theta_rms": 5,
+    "theta_n5": 5,
+    "delta_std": 5,
+    "theta_n75": 5,
+    "petrosian": 4,
+    "alpha_n5": 4,
+    "beta_rms": 4,
+    "sampen": 3,
+    "beta_zerocrossing": 3,
+    "approxen": 2,
+    "beta_meancrossing": 2,
+    "beta_n5": 1,
+    "theta_n25": 1,
+    "delta_rms": 1
+   },
+   "selected_in_all_folds": 19,
+   "et_importance_mean": {
+    "delta_entropy": 0.0034,
+    "delta_zerocrossing": 0.0073,
+    "delta_meancrossing": 0.0067,
+    "delta_n5": 0.0067,
+    "delta_n25": 0.0067,
+    "delta_n75": 0.0069,
+    "delta_median": 0.005,
+    "delta_mean": 0.0046,
+    "delta_std": 0.0107,
+    "delta_var": 0.0015,
+    "delta_rms": 0.0101,
+    "theta_entropy": 0.0029,
+    "theta_zerocrossing": 0.0068,
+    "theta_meancrossing": 0.006,
+    "theta_n5": 0.0097,
+    "theta_n25": 0.0077,
+    "theta_n75": 0.0084,
+    "theta_median": 0.0047,
+    "theta_mean": 0.0049,
+    "theta_std": 0.0131,
+    "theta_var": 0.0012,
+    "theta_rms": 0.0112,
+    "alpha_entropy": 0.0033,
+    "alpha_zerocrossing": 0.0079,
+    "alpha_meancrossing": 0.0073,
+    "alpha_n5": 0.0149,
+    "alpha_n25": 0.0203,
+    "alpha_n75": 0.0196,
+    "alpha_median": 0.0053,
+    "alpha_mean": 0.0051,
+    "alpha_std": 0.0153,
+    "alpha_var": 0.0003,
+    "alpha_rms": 0.0203,
+    "beta_entropy": 0.0029,
+    "beta_zerocrossing": 0.0331,
+    "beta_meancrossing": 0.0303,
+    "beta_n5": 0.0128,
+    "beta_n25": 0.0143,
+    "beta_n75": 0.0147,
+    "beta_median": 0.0048,
+    "beta_mean": 0.0049,
+    "beta_std": 0.0116,
+    "beta_var": 0.0002,
+    "beta_rms": 0.013,
+    "lempelziv": 0.0028,
+    "spectral_welch": 0.0334,
+    "approxen": 0.0577,
+    "sampen": 0.0591,
+    "permen": 0.0546,
+    "petrosian": 0.0388,
+    "hjorthmobility": 0.0861,
+    "hjorthcomplexity": 0.0447,
+    "dfa": 0.0774,
+    "katz": 0.018,
+    "higuchi": 0.119
+   },
+   "mi_mean": {
+    "delta_entropy": 0.01,
+    "delta_zerocrossing": 0.0165,
+    "delta_meancrossing": 0.0103,
+    "delta_n5": 0.0274,
+    "delta_n25": 0.033,
+    "delta_n75": 0.0326,
+    "delta_median": 0.0151,
+    "delta_mean": 0.007,
+    "delta_std": 0.0364,
+    "delta_var": 0.0364,
+    "delta_rms": 0.0356,
+    "theta_entropy": 0.0089,
+    "theta_zerocrossing": 0.0032,
+    "theta_meancrossing": 0.0038,
+    "theta_n5": 0.0661,
+    "theta_n25": 0.0584,
+    "theta_n75": 0.0587,
+    "theta_median": 0.0151,
+    "theta_mean": 0.0165,
+    "theta_std": 0.0729,
+    "theta_var": 0.0728,
+    "theta_rms": 0.0725,
+    "alpha_entropy": 0.008,
+    "alpha_zerocrossing": 0.0008,
+    "alpha_meancrossing": 0.001,
+    "alpha_n5": 0.1194,
+    "alpha_n25": 0.1209,
+    "alpha_n75": 0.1192,
+    "alpha_median": 0.0215,
+    "alpha_mean": 0.0209,
+    "alpha_std": 0.1164,
+    "alpha_var": 0.1164,
+    "alpha_rms": 0.1251,
+    "beta_entropy": 0.0054,
+    "beta_zerocrossing": 0.0738,
+    "beta_meancrossing": 0.0749,
+    "beta_n5": 0.0863,
+    "beta_n25": 0.088,
+    "beta_n75": 0.0885,
+    "beta_median": 0.0054,
+    "beta_mean": 0.0042,
+    "beta_std": 0.0837,
+    "beta_var": 0.0837,
+    "beta_rms": 0.0894,
+    "lempelziv": 0.0071,
+    "spectral_welch": 0.1109,
+    "approxen": 0.1392,
+    "sampen": 0.1346,
+    "permen": 0.1318,
+    "petrosian": 0.1292,
+    "hjorthmobility": 0.1865,
+    "hjorthcomplexity": 0.1242,
+    "dfa": 0.118,
+    "katz": 0.1062,
+    "higuchi": 0.2305
+   }
+  },
+  "3class": {
+   "selection_frequency": {
+    "higuchi": 5,
+    "hjorthmobility": 5,
+    "permen": 5,
+    "alpha_std": 5,
+    "alpha_rms": 5,
+    "alpha_n5": 5,
+    "alpha_n25": 5,
+    "theta_std": 5,
+    "theta_rms": 5,
+    "spectral_welch": 5,
+    "dfa": 5,
+    "alpha_n75": 5,
+    "hjorthcomplexity": 5,
+    "theta_n5": 5,
+    "beta_rms": 5,
+    "beta_n25": 5,
+    "beta_n75": 5,
+    "beta_std": 5,
+    "katz": 5,
+    "theta_n75": 5,
+    "petrosian": 4,
+    "theta_n25": 4,
+    "beta_meancrossing": 3,
+    "approxen": 3,
+    "sampen": 2,
+    "beta_zerocrossing": 2,
+    "delta_rms": 2
+   },
+   "selected_in_all_folds": 20,
+   "et_importance_mean": {
+    "delta_entropy": 0.0026,
+    "delta_zerocrossing": 0.0087,
+    "delta_meancrossing": 0.0069,
+    "delta_n5": 0.0072,
+    "delta_n25": 0.0085,
+    "delta_n75": 0.0092,
+    "delta_median": 0.0059,
+    "delta_mean": 0.0052,
+    "delta_std": 0.0108,
+    "delta_var": 0.0012,
+    "delta_rms": 0.0117,
+    "theta_entropy": 0.0026,
+    "theta_zerocrossing": 0.0065,
+    "theta_meancrossing": 0.0062,
+    "theta_n5": 0.0174,
+    "theta_n25": 0.0125,
+    "theta_n75": 0.0133,
+    "theta_median": 0.0056,
+    "theta_mean": 0.0059,
+    "theta_std": 0.028,
+    "theta_var": 0.0013,
+    "theta_rms": 0.0269,
+    "alpha_entropy": 0.0028,
+    "alpha_zerocrossing": 0.0078,
+    "alpha_meancrossing": 0.007,
+    "alpha_n5": 0.0184,
+    "alpha_n25": 0.0252,
+    "alpha_n75": 0.0208,
+    "alpha_median": 0.0061,
+    "alpha_mean": 0.0057,
+    "alpha_std": 0.0218,
+    "alpha_var": 0.0005,
+    "alpha_rms": 0.0245,
+    "beta_entropy": 0.0027,
+    "beta_zerocrossing": 0.0217,
+    "beta_meancrossing": 0.0215,
+    "beta_n5": 0.0153,
+    "beta_n25": 0.0176,
+    "beta_n75": 0.0179,
+    "beta_median": 0.0056,
+    "beta_mean": 0.0054,
+    "beta_std": 0.0129,
+    "beta_var": 0.0001,
+    "beta_rms": 0.0159,
+    "lempelziv": 0.0025,
+    "spectral_welch": 0.0306,
+    "approxen": 0.0646,
+    "sampen": 0.0627,
+    "permen": 0.059,
+    "petrosian": 0.0475,
+    "hjorthmobility": 0.0585,
+    "hjorthcomplexity": 0.0339,
+    "dfa": 0.0553,
+    "katz": 0.0201,
+    "higuchi": 0.0842
+   },
+   "mi_mean": {
+    "delta_entropy": 0.0059,
+    "delta_zerocrossing": 0.0223,
+    "delta_meancrossing": 0.0118,
+    "delta_n5": 0.0722,
+    "delta_n25": 0.09,
+    "delta_n75": 0.0869,
+    "delta_median": 0.0415,
+    "delta_mean": 0.0227,
+    "delta_std": 0.0962,
+    "delta_var": 0.0962,
+    "delta_rms": 0.1058,
+    "theta_entropy": 0.0072,
+    "theta_zerocrossing": 0.0052,
+    "theta_meancrossing": 0.0046,
+    "theta_n5": 0.1609,
+    "theta_n25": 0.1314,
+    "theta_n75": 0.1296,
+    "theta_median": 0.029,
+    "theta_mean": 0.0435,
+    "theta_std": 0.1829,
+    "theta_var": 0.1829,
+    "theta_rms": 0.1823,
+    "alpha_entropy": 0.0056,
+    "alpha_zerocrossing": 0.0128,
+    "alpha_meancrossing": 0.0103,
+    "alpha_n5": 0.1994,
+    "alpha_n25": 0.1903,
+    "alpha_n75": 0.1836,
+    "alpha_median": 0.0316,
+    "alpha_mean": 0.0348,
+    "alpha_std": 0.2109,
+    "alpha_var": 0.2109,
+    "alpha_rms": 0.2156,
+    "beta_entropy": 0.0059,
+    "beta_zerocrossing": 0.0762,
+    "beta_meancrossing": 0.0771,
+    "beta_n5": 0.1512,
+    "beta_n25": 0.1497,
+    "beta_n75": 0.1471,
+    "beta_median": 0.0116,
+    "beta_mean": 0.0119,
+    "beta_std": 0.1538,
+    "beta_var": 0.1538,
+    "beta_rms": 0.1589,
+    "lempelziv": 0.0052,
+    "spectral_welch": 0.1553,
+    "approxen": 0.2017,
+    "sampen": 0.2004,
+    "permen": 0.1976,
+    "petrosian": 0.198,
+    "hjorthmobility": 0.2249,
+    "hjorthcomplexity": 0.1339,
+    "dfa": 0.1545,
+    "katz": 0.1459,
+    "higuchi": 0.25
+   }
+  },
+  "5class": {
+   "selection_frequency": {
+    "hjorthmobility": 5,
+    "higuchi": 5,
+    "theta_rms": 5,
+    "alpha_rms": 5,
+    "theta_std": 5,
+    "petrosian": 5,
+    "alpha_std": 5,
+    "dfa": 5,
+    "spectral_welch": 5,
+    "alpha_n25": 5,
+    "theta_n5": 5,
+    "alpha_n75": 5,
+    "theta_n75": 5,
+    "theta_n25": 5,
+    "hjorthcomplexity": 5,
+    "beta_rms": 5,
+    "beta_n75": 5,
+    "beta_std": 5,
+    "beta_n25": 5,
+    "delta_rms": 5,
+    "katz": 5,
+    "approxen": 4,
+    "permen": 4,
+    "alpha_n5": 4,
+    "sampen": 1,
+    "theta_var": 1,
+    "beta_zerocrossing": 1
+   },
+   "selected_in_all_folds": 21,
+   "et_importance_mean": {
+    "delta_entropy": 0.0021,
+    "delta_zerocrossing": 0.0085,
+    "delta_meancrossing": 0.007,
+    "delta_n5": 0.0084,
+    "delta_n25": 0.0122,
+    "delta_n75": 0.0119,
+    "delta_median": 0.0067,
+    "delta_mean": 0.0057,
+    "delta_std": 0.0116,
+    "delta_var": 0.0012,
+    "delta_rms": 0.0149,
+    "theta_entropy": 0.0022,
+    "theta_zerocrossing": 0.0068,
+    "theta_meancrossing": 0.0067,
+    "theta_n5": 0.0217,
+    "theta_n25": 0.0173,
+    "theta_n75": 0.0179,
+    "theta_median": 0.0062,
+    "theta_mean": 0.0064,
+    "theta_std": 0.0305,
+    "theta_var": 0.0012,
+    "theta_rms": 0.0334,
+    "alpha_entropy": 0.0022,
+    "alpha_zerocrossing": 0.0083,
+    "alpha_meancrossing": 0.0078,
+    "alpha_n5": 0.0193,
+    "alpha_n25": 0.0236,
+    "alpha_n75": 0.0213,
+    "alpha_median": 0.0064,
+    "alpha_mean": 0.0061,
+    "alpha_std": 0.0216,
+    "alpha_var": 0.0004,
+    "alpha_rms": 0.025,
+    "beta_entropy": 0.0022,
+    "beta_zerocrossing": 0.0182,
+    "beta_meancrossing": 0.0178,
+    "beta_n5": 0.0128,
+    "beta_n25": 0.0167,
+    "beta_n75": 0.016,
+    "beta_median": 0.006,
+    "beta_mean": 0.0059,
+    "beta_std": 0.0127,
+    "beta_var": 0.0001,
+    "beta_rms": 0.0143,
+    "lempelziv": 0.002,
+    "spectral_welch": 0.0398,
+    "approxen": 0.0686,
+    "sampen": 0.0607,
+    "permen": 0.0564,
+    "petrosian": 0.0456,
+    "hjorthmobility": 0.052,
+    "hjorthcomplexity": 0.0296,
+    "dfa": 0.0515,
+    "katz": 0.0193,
+    "higuchi": 0.0694
+   },
+   "mi_mean": {
+    "delta_entropy": 0.0055,
+    "delta_zerocrossing": 0.0323,
+    "delta_meancrossing": 0.0205,
+    "delta_n5": 0.1645,
+    "delta_n25": 0.1989,
+    "delta_n75": 0.1965,
+    "delta_median": 0.0947,
+    "delta_mean": 0.0406,
+    "delta_std": 0.2022,
+    "delta_var": 0.2022,
+    "delta_rms": 0.2333,
+    "theta_entropy": 0.0046,
+    "theta_zerocrossing": 0.0114,
+    "theta_meancrossing": 0.0105,
+    "theta_n5": 0.3179,
+    "theta_n25": 0.2579,
+    "theta_n75": 0.25,
+    "theta_median": 0.0494,
+    "theta_mean": 0.0727,
+    "theta_std": 0.355,
+    "theta_var": 0.355,
+    "theta_rms": 0.3641,
+    "alpha_entropy": 0.0064,
+    "alpha_zerocrossing": 0.0345,
+    "alpha_meancrossing": 0.0331,
+    "alpha_n5": 0.3332,
+    "alpha_n25": 0.3127,
+    "alpha_n75": 0.3063,
+    "alpha_median": 0.0433,
+    "alpha_mean": 0.0441,
+    "alpha_std": 0.3578,
+    "alpha_var": 0.3578,
+    "alpha_rms": 0.3697,
+    "beta_entropy": 0.0043,
+    "beta_zerocrossing": 0.0906,
+    "beta_meancrossing": 0.092,
+    "beta_n5": 0.2366,
+    "beta_n25": 0.2321,
+    "beta_n75": 0.2236,
+    "beta_median": 0.0211,
+    "beta_mean": 0.0184,
+    "beta_std": 0.2431,
+    "beta_var": 0.2431,
+    "beta_rms": 0.2508,
+    "lempelziv": 0.004,
+    "spectral_welch": 0.294,
+    "approxen": 0.3487,
+    "sampen": 0.3418,
+    "permen": 0.3001,
+    "petrosian": 0.3046,
+    "hjorthmobility": 0.3654,
+    "hjorthcomplexity": 0.1965,
+    "dfa": 0.2785,
+    "katz": 0.2192,
+    "higuchi": 0.3447
+   }
+  }
+ },
+ "results": {
+  "2class": {
+   "rf_full": {
+    "accuracy": [
+     0.8862,
+     0.0048
+    ],
+    "balanced_accuracy": [
+     0.8298,
+     0.0254
+    ],
+    "macro_f1": [
+     0.8088,
+     0.0071
+    ],
+    "kappa": [
+     0.6185,
+     0.0143
+    ],
+    "precision": [
+     [
+      0.6433,
+      0.9468
+     ],
+     [
+      0.0347,
+      0.0123
+     ]
+    ],
+    "recall": [
+     [
+      0.7447,
+      0.9149
+     ],
+     [
+      0.0688,
+      0.0186
+     ]
+    ],
+    "f1": [
+     [
+      0.6873,
+      0.9304
+     ],
+     [
+      0.0158,
+      0.0039
+     ]
+    ],
+    "auc": [
+     [
+      0.9196,
+      0.9196
+     ],
+     [
+      0.0042,
+      0.0042
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.7447,
+      0.2553
+     ],
+     [
+      0.0851,
+      0.9149
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0688,
+      0.0688
+     ],
+     [
+      0.0186,
+      0.0186
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.8823,
+      0.8901
+     ],
+     "balanced_accuracy": [
+      0.8245,
+      0.8355
+     ],
+     "macro_f1": [
+      0.8027,
+      0.8154
+     ],
+     "kappa": [
+      0.606,
+      0.6311
+     ],
+     "f1_per_class": [
+      [
+       0.6774,
+       0.6988
+      ],
+      [
+       0.9278,
+       0.9331
+      ]
+     ]
+    },
+    "params_per_fold": [
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": null
+     }
+    ],
+    "leaf_classes_per_fold": [
+     [
+      725465,
+      1244076
+     ],
+     [
+      738277,
+      1256144
+     ],
+     [
+      717117,
+      1211790
+     ],
+     [
+      745383,
+      1275125
+     ],
+     [
+      918391,
+      923686
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "higuchi": 0.2368,
+      "hjorthmobility": 0.1289,
+      "permen": 0.0827,
+      "sampen": 0.0656,
+      "petrosian": 0.0608,
+      "dfa": 0.0659,
+      "hjorthcomplexity": 0.0792,
+      "alpha_rms": 0.0104,
+      "alpha_n25": 0.0111,
+      "spectral_welch": 0.046,
+      "alpha_n75": 0.0103,
+      "alpha_std": 0.0125,
+      "alpha_n5": 0.0157,
+      "katz": 0.0421,
+      "beta_zerocrossing": 0.0426,
+      "beta_rms": 0.0072,
+      "beta_n75": 0.0075,
+      "beta_n25": 0.0077,
+      "beta_std": 0.0095,
+      "theta_std": 0.0136,
+      "theta_rms": 0.008,
+      "theta_n5": 0.0111,
+      "delta_std": 0.0169,
+      "theta_n75": 0.0078
+     },
+     {
+      "higuchi": 0.2313,
+      "hjorthmobility": 0.1347,
+      "approxen": 0.0636,
+      "permen": 0.0683,
+      "petrosian": 0.0592,
+      "hjorthcomplexity": 0.0809,
+      "dfa": 0.071,
+      "alpha_n75": 0.0104,
+      "alpha_rms": 0.01,
+      "alpha_n25": 0.011,
+      "spectral_welch": 0.054,
+      "alpha_std": 0.0131,
+      "alpha_n5": 0.0144,
+      "katz": 0.0403,
+      "beta_n75": 0.0077,
+      "beta_n25": 0.008,
+      "beta_zerocrossing": 0.0459,
+      "beta_n5": 0.0101,
+      "theta_std": 0.0127,
+      "theta_rms": 0.0081,
+      "beta_std": 0.0091,
+      "theta_n5": 0.0109,
+      "delta_std": 0.0175,
+      "theta_n75": 0.0078
+     },
+     {
+      "higuchi": 0.2423,
+      "hjorthmobility": 0.1309,
+      "sampen": 0.0681,
+      "permen": 0.0682,
+      "petrosian": 0.0627,
+      "dfa": 0.0784,
+      "hjorthcomplexity": 0.0739,
+      "alpha_rms": 0.0102,
+      "alpha_n25": 0.0108,
+      "alpha_n75": 0.0103,
+      "spectral_welch": 0.0462,
+      "alpha_n5": 0.0149,
+      "katz": 0.0413,
+      "alpha_std": 0.0131,
+      "beta_meancrossing": 0.042,
+      "beta_n75": 0.0075,
+      "beta_n25": 0.0076,
+      "beta_rms": 0.0071,
+      "beta_std": 0.0094,
+      "theta_std": 0.0122,
+      "theta_rms": 0.0078,
+      "theta_n5": 0.0108,
+      "delta_std": 0.0166,
+      "theta_n75": 0.0076
+     },
+     {
+      "higuchi": 0.2231,
+      "hjorthmobility": 0.1294,
+      "sampen": 0.0624,
+      "dfa": 0.0779,
+      "hjorthcomplexity": 0.0841,
+      "permen": 0.0723,
+      "petrosian": 0.0673,
+      "alpha_rms": 0.0117,
+      "spectral_welch": 0.0446,
+      "alpha_n25": 0.0113,
+      "alpha_std": 0.0143,
+      "alpha_n75": 0.0111,
+      "katz": 0.0436,
+      "beta_zerocrossing": 0.0474,
+      "beta_n75": 0.0077,
+      "beta_rms": 0.0074,
+      "beta_n25": 0.0078,
+      "beta_std": 0.0098,
+      "theta_std": 0.0135,
+      "theta_rms": 0.0085,
+      "delta_std": 0.0174,
+      "theta_n5": 0.0114,
+      "theta_n25": 0.008,
+      "theta_n75": 0.0081
+     },
+     {
+      "higuchi": 0.2229,
+      "hjorthmobility": 0.1322,
+      "approxen": 0.0473,
+      "permen": 0.067,
+      "hjorthcomplexity": 0.0989,
+      "dfa": 0.0812,
+      "alpha_rms": 0.0137,
+      "spectral_welch": 0.0554,
+      "alpha_n25": 0.015,
+      "alpha_n75": 0.014,
+      "alpha_n5": 0.0215,
+      "katz": 0.0429,
+      "alpha_std": 0.017,
+      "beta_meancrossing": 0.0403,
+      "beta_n75": 0.0116,
+      "beta_n25": 0.012,
+      "beta_rms": 0.0104,
+      "theta_std": 0.0167,
+      "beta_std": 0.0129,
+      "theta_rms": 0.0111,
+      "theta_n5": 0.0157,
+      "theta_n75": 0.0103,
+      "delta_std": 0.0171,
+      "delta_rms": 0.0129
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "higuchi",
+      "hjorthmobility",
+      "permen",
+      "sampen",
+      "petrosian",
+      "dfa",
+      "hjorthcomplexity",
+      "alpha_rms",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_std",
+      "alpha_n5",
+      "katz",
+      "beta_zerocrossing",
+      "beta_rms",
+      "beta_n75",
+      "beta_n25",
+      "beta_std",
+      "theta_std",
+      "theta_rms",
+      "theta_n5",
+      "delta_std",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "petrosian",
+      "hjorthcomplexity",
+      "dfa",
+      "alpha_n75",
+      "alpha_rms",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_std",
+      "alpha_n5",
+      "katz",
+      "beta_n75",
+      "beta_n25",
+      "beta_zerocrossing",
+      "beta_n5",
+      "theta_std",
+      "theta_rms",
+      "beta_std",
+      "theta_n5",
+      "delta_std",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "sampen",
+      "permen",
+      "petrosian",
+      "dfa",
+      "hjorthcomplexity",
+      "alpha_rms",
+      "alpha_n25",
+      "alpha_n75",
+      "spectral_welch",
+      "alpha_n5",
+      "katz",
+      "alpha_std",
+      "beta_meancrossing",
+      "beta_n75",
+      "beta_n25",
+      "beta_rms",
+      "beta_std",
+      "theta_std",
+      "theta_rms",
+      "theta_n5",
+      "delta_std",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "sampen",
+      "dfa",
+      "hjorthcomplexity",
+      "permen",
+      "petrosian",
+      "alpha_rms",
+      "spectral_welch",
+      "alpha_n25",
+      "alpha_std",
+      "alpha_n75",
+      "katz",
+      "beta_zerocrossing",
+      "beta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_std",
+      "theta_std",
+      "theta_rms",
+      "delta_std",
+      "theta_n5",
+      "theta_n25",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "hjorthcomplexity",
+      "dfa",
+      "alpha_rms",
+      "spectral_welch",
+      "alpha_n25",
+      "alpha_n75",
+      "alpha_n5",
+      "katz",
+      "alpha_std",
+      "beta_meancrossing",
+      "beta_n75",
+      "beta_n25",
+      "beta_rms",
+      "theta_std",
+      "beta_std",
+      "theta_rms",
+      "theta_n5",
+      "theta_n75",
+      "delta_std",
+      "delta_rms"
+     ]
+    ],
+    "seconds_per_fold": [
+     92.2,
+     97.4,
+     107.7,
+     112.3,
+     107.2
+    ]
+   },
+   "rf_full_nocw": {
+    "accuracy": [
+     0.8999,
+     0.0052
+    ],
+    "balanced_accuracy": [
+     0.7958,
+     0.0112
+    ],
+    "macro_f1": [
+     0.8116,
+     0.0096
+    ],
+    "kappa": [
+     0.6236,
+     0.019
+    ],
+    "precision": [
+     [
+      0.7338,
+      0.9286
+     ],
+     [
+      0.0231,
+      0.0043
+     ]
+    ],
+    "recall": [
+     [
+      0.6389,
+      0.9528
+     ],
+     [
+      0.024,
+      0.006
+     ]
+    ],
+    "f1": [
+     [
+      0.6827,
+      0.9406
+     ],
+     [
+      0.0164,
+      0.0031
+     ]
+    ],
+    "auc": [
+     [
+      0.9212,
+      0.9212
+     ],
+     [
+      0.0052,
+      0.0052
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.6389,
+      0.3611
+     ],
+     [
+      0.0472,
+      0.9528
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.024,
+      0.024
+     ],
+     [
+      0.006,
+      0.006
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.8969,
+      0.9028
+     ],
+     "balanced_accuracy": [
+      0.7901,
+      0.8017
+     ],
+     "macro_f1": [
+      0.8059,
+      0.8172
+     ],
+     "kappa": [
+      0.612,
+      0.6348
+     ],
+     "f1_per_class": [
+      [
+       0.6724,
+       0.6932
+      ],
+      [
+       0.9386,
+       0.9425
+      ]
+     ]
+    },
+    "params_per_fold": [
+     {
+      "max_depth": 20,
+      "class_weight": null
+     },
+     {
+      "max_depth": 20,
+      "class_weight": null
+     },
+     {
+      "max_depth": 20,
+      "class_weight": null
+     },
+     {
+      "max_depth": 20,
+      "class_weight": null
+     },
+     {
+      "max_depth": 20,
+      "class_weight": null
+     }
+    ],
+    "leaf_classes_per_fold": [
+     [
+      955591,
+      964837
+     ],
+     [
+      959207,
+      962084
+     ],
+     [
+      961999,
+      964465
+     ],
+     [
+      955815,
+      958317
+     ],
+     [
+      918391,
+      923686
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "higuchi": 0.1972,
+      "hjorthmobility": 0.1206,
+      "permen": 0.0612,
+      "sampen": 0.0579,
+      "petrosian": 0.0494,
+      "dfa": 0.0861,
+      "hjorthcomplexity": 0.0816,
+      "alpha_rms": 0.0147,
+      "alpha_n25": 0.015,
+      "spectral_welch": 0.0564,
+      "alpha_n75": 0.0142,
+      "alpha_std": 0.0178,
+      "alpha_n5": 0.0224,
+      "katz": 0.0469,
+      "beta_zerocrossing": 0.0365,
+      "beta_rms": 0.0108,
+      "beta_n75": 0.0119,
+      "beta_n25": 0.012,
+      "beta_std": 0.0133,
+      "theta_std": 0.0169,
+      "theta_rms": 0.0116,
+      "theta_n5": 0.0162,
+      "delta_std": 0.0188,
+      "theta_n75": 0.0107
+     },
+     {
+      "higuchi": 0.2099,
+      "hjorthmobility": 0.1155,
+      "approxen": 0.0551,
+      "permen": 0.0551,
+      "petrosian": 0.0454,
+      "hjorthcomplexity": 0.085,
+      "dfa": 0.0845,
+      "alpha_n75": 0.014,
+      "alpha_rms": 0.0139,
+      "alpha_n25": 0.0149,
+      "spectral_welch": 0.0594,
+      "alpha_std": 0.0177,
+      "alpha_n5": 0.0214,
+      "katz": 0.0443,
+      "beta_n75": 0.0117,
+      "beta_n25": 0.0123,
+      "beta_zerocrossing": 0.0384,
+      "beta_n5": 0.0155,
+      "theta_std": 0.0167,
+      "theta_rms": 0.0116,
+      "beta_std": 0.0128,
+      "theta_n5": 0.0153,
+      "delta_std": 0.0192,
+      "theta_n75": 0.0105
+     },
+     {
+      "higuchi": 0.2076,
+      "hjorthmobility": 0.1186,
+      "sampen": 0.0581,
+      "permen": 0.0594,
+      "petrosian": 0.046,
+      "dfa": 0.0887,
+      "hjorthcomplexity": 0.0718,
+      "alpha_rms": 0.0142,
+      "alpha_n25": 0.0149,
+      "alpha_n75": 0.014,
+      "spectral_welch": 0.061,
+      "alpha_n5": 0.0224,
+      "katz": 0.0498,
+      "alpha_std": 0.0177,
+      "beta_meancrossing": 0.0353,
+      "beta_n75": 0.0117,
+      "beta_n25": 0.012,
+      "beta_rms": 0.0109,
+      "beta_std": 0.0133,
+      "theta_std": 0.0165,
+      "theta_rms": 0.0114,
+      "theta_n5": 0.0151,
+      "delta_std": 0.0189,
+      "theta_n75": 0.0107
+     },
+     {
+      "higuchi": 0.1992,
+      "hjorthmobility": 0.12,
+      "sampen": 0.0574,
+      "dfa": 0.0958,
+      "hjorthcomplexity": 0.0845,
+      "permen": 0.0502,
+      "petrosian": 0.0481,
+      "alpha_rms": 0.016,
+      "spectral_welch": 0.0522,
+      "alpha_n25": 0.0151,
+      "alpha_std": 0.0195,
+      "alpha_n75": 0.0149,
+      "katz": 0.0533,
+      "beta_zerocrossing": 0.039,
+      "beta_n75": 0.0117,
+      "beta_rms": 0.0112,
+      "beta_n25": 0.0118,
+      "beta_std": 0.014,
+      "theta_std": 0.017,
+      "theta_rms": 0.0117,
+      "delta_std": 0.0192,
+      "theta_n5": 0.0165,
+      "theta_n25": 0.0108,
+      "theta_n75": 0.0109
+     },
+     {
+      "higuchi": 0.2229,
+      "hjorthmobility": 0.1322,
+      "approxen": 0.0473,
+      "permen": 0.067,
+      "hjorthcomplexity": 0.0989,
+      "dfa": 0.0812,
+      "alpha_rms": 0.0137,
+      "spectral_welch": 0.0554,
+      "alpha_n25": 0.015,
+      "alpha_n75": 0.014,
+      "alpha_n5": 0.0215,
+      "katz": 0.0429,
+      "alpha_std": 0.017,
+      "beta_meancrossing": 0.0403,
+      "beta_n75": 0.0116,
+      "beta_n25": 0.012,
+      "beta_rms": 0.0104,
+      "theta_std": 0.0167,
+      "beta_std": 0.0129,
+      "theta_rms": 0.0111,
+      "theta_n5": 0.0157,
+      "theta_n75": 0.0103,
+      "delta_std": 0.0171,
+      "delta_rms": 0.0129
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "higuchi",
+      "hjorthmobility",
+      "permen",
+      "sampen",
+      "petrosian",
+      "dfa",
+      "hjorthcomplexity",
+      "alpha_rms",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_std",
+      "alpha_n5",
+      "katz",
+      "beta_zerocrossing",
+      "beta_rms",
+      "beta_n75",
+      "beta_n25",
+      "beta_std",
+      "theta_std",
+      "theta_rms",
+      "theta_n5",
+      "delta_std",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "petrosian",
+      "hjorthcomplexity",
+      "dfa",
+      "alpha_n75",
+      "alpha_rms",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_std",
+      "alpha_n5",
+      "katz",
+      "beta_n75",
+      "beta_n25",
+      "beta_zerocrossing",
+      "beta_n5",
+      "theta_std",
+      "theta_rms",
+      "beta_std",
+      "theta_n5",
+      "delta_std",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "sampen",
+      "permen",
+      "petrosian",
+      "dfa",
+      "hjorthcomplexity",
+      "alpha_rms",
+      "alpha_n25",
+      "alpha_n75",
+      "spectral_welch",
+      "alpha_n5",
+      "katz",
+      "alpha_std",
+      "beta_meancrossing",
+      "beta_n75",
+      "beta_n25",
+      "beta_rms",
+      "beta_std",
+      "theta_std",
+      "theta_rms",
+      "theta_n5",
+      "delta_std",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "sampen",
+      "dfa",
+      "hjorthcomplexity",
+      "permen",
+      "petrosian",
+      "alpha_rms",
+      "spectral_welch",
+      "alpha_n25",
+      "alpha_std",
+      "alpha_n75",
+      "katz",
+      "beta_zerocrossing",
+      "beta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_std",
+      "theta_std",
+      "theta_rms",
+      "delta_std",
+      "theta_n5",
+      "theta_n25",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "hjorthcomplexity",
+      "dfa",
+      "alpha_rms",
+      "spectral_welch",
+      "alpha_n25",
+      "alpha_n75",
+      "alpha_n5",
+      "katz",
+      "alpha_std",
+      "beta_meancrossing",
+      "beta_n75",
+      "beta_n25",
+      "beta_rms",
+      "theta_std",
+      "beta_std",
+      "theta_rms",
+      "theta_n5",
+      "theta_n75",
+      "delta_std",
+      "delta_rms"
+     ]
+    ],
+    "seconds_per_fold": [
+     49.1,
+     59.0,
+     60.1,
+     50.7,
+     58.1
+    ]
+   },
+   "rf_hw": {
+    "accuracy": [
+     0.885,
+     0.0047
+    ],
+    "balanced_accuracy": [
+     0.7628,
+     0.0108
+    ],
+    "macro_f1": [
+     0.7804,
+     0.0091
+    ],
+    "kappa": [
+     0.5615,
+     0.018
+    ],
+    "precision": [
+     [
+      0.6898,
+      0.9172
+     ],
+     [
+      0.0208,
+      0.0041
+     ]
+    ],
+    "recall": [
+     [
+      0.5785,
+      0.9471
+     ],
+     [
+      0.0234,
+      0.0057
+     ]
+    ],
+    "f1": [
+     [
+      0.6289,
+      0.9319
+     ],
+     [
+      0.0159,
+      0.0029
+     ]
+    ],
+    "auc": [
+     [
+      0.9052,
+      0.9052
+     ],
+     [
+      0.0057,
+      0.0057
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.5785,
+      0.4215
+     ],
+     [
+      0.0529,
+      0.9471
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0234,
+      0.0234
+     ],
+     [
+      0.0057,
+      0.0057
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.8816,
+      0.8885
+     ],
+     "balanced_accuracy": [
+      0.7566,
+      0.769
+     ],
+     "macro_f1": [
+      0.7744,
+      0.7864
+     ],
+     "kappa": [
+      0.5495,
+      0.5735
+     ],
+     "f1_per_class": [
+      [
+       0.6179,
+       0.64
+      ],
+      [
+       0.9298,
+       0.9343
+      ]
+     ]
+    },
+    "leaf_classes_per_fold": [
+     [
+      1637,
+      2418
+     ],
+     [
+      1808,
+      2466
+     ],
+     [
+      1778,
+      2362
+     ],
+     [
+      1726,
+      2480
+     ],
+     [
+      1743,
+      2577
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "higuchi": 0.3875,
+      "hjorthmobility": 0.0677,
+      "permen": 0.0976,
+      "sampen": 0.0719,
+      "petrosian": 0.0783,
+      "dfa": 0.1142,
+      "hjorthcomplexity": 0.0583,
+      "alpha_rms": 0.0017,
+      "alpha_n25": 0.0012,
+      "spectral_welch": 0.0285,
+      "alpha_n75": 0.0009,
+      "alpha_std": 0.005,
+      "alpha_n5": 0.0031,
+      "katz": 0.0314,
+      "beta_zerocrossing": 0.0311,
+      "beta_rms": 0.0006,
+      "beta_n75": 0.0003,
+      "beta_n25": 0.0005,
+      "beta_std": 0.0029,
+      "theta_std": 0.0086,
+      "theta_rms": 0.0012,
+      "theta_n5": 0.0014,
+      "delta_std": 0.0057,
+      "theta_n75": 0.0005
+     },
+     {
+      "higuchi": 0.4005,
+      "hjorthmobility": 0.0918,
+      "approxen": 0.1036,
+      "permen": 0.034,
+      "petrosian": 0.0747,
+      "hjorthcomplexity": 0.0943,
+      "dfa": 0.0624,
+      "alpha_n75": 0.0011,
+      "alpha_rms": 0.0017,
+      "alpha_n25": 0.0017,
+      "spectral_welch": 0.0234,
+      "alpha_std": 0.0049,
+      "alpha_n5": 0.005,
+      "katz": 0.0154,
+      "beta_n75": 0.0008,
+      "beta_n25": 0.0006,
+      "beta_zerocrossing": 0.0606,
+      "beta_n5": 0.0018,
+      "theta_std": 0.0057,
+      "theta_rms": 0.0007,
+      "beta_std": 0.0012,
+      "theta_n5": 0.0065,
+      "delta_std": 0.0071,
+      "theta_n75": 0.0006
+     },
+     {
+      "higuchi": 0.389,
+      "hjorthmobility": 0.0843,
+      "sampen": 0.1147,
+      "permen": 0.03,
+      "petrosian": 0.0783,
+      "dfa": 0.1174,
+      "hjorthcomplexity": 0.0595,
+      "alpha_rms": 0.0016,
+      "alpha_n25": 0.0013,
+      "alpha_n75": 0.0008,
+      "spectral_welch": 0.0327,
+      "alpha_n5": 0.0037,
+      "katz": 0.0117,
+      "alpha_std": 0.0029,
+      "beta_meancrossing": 0.0406,
+      "beta_n75": 0.0008,
+      "beta_n25": 0.0009,
+      "beta_rms": 0.0006,
+      "beta_std": 0.0012,
+      "theta_std": 0.0144,
+      "theta_rms": 0.0012,
+      "theta_n5": 0.005,
+      "delta_std": 0.0067,
+      "theta_n75": 0.0005
+     },
+     {
+      "higuchi": 0.3547,
+      "hjorthmobility": 0.0427,
+      "sampen": 0.063,
+      "dfa": 0.098,
+      "hjorthcomplexity": 0.1515,
+      "permen": 0.0978,
+      "petrosian": 0.0716,
+      "alpha_rms": 0.0025,
+      "spectral_welch": 0.0301,
+      "alpha_n25": 0.0008,
+      "alpha_std": 0.0035,
+      "alpha_n75": 0.0011,
+      "katz": 0.0317,
+      "beta_zerocrossing": 0.0272,
+      "beta_n75": 0.0004,
+      "beta_rms": 0.0011,
+      "beta_n25": 0.0007,
+      "beta_std": 0.002,
+      "theta_std": 0.0074,
+      "theta_rms": 0.0017,
+      "delta_std": 0.0062,
+      "theta_n5": 0.0036,
+      "theta_n25": 0.0003,
+      "theta_n75": 0.0005
+     },
+     {
+      "higuchi": 0.384,
+      "hjorthmobility": 0.0698,
+      "approxen": 0.0544,
+      "permen": 0.0879,
+      "hjorthcomplexity": 0.1508,
+      "dfa": 0.1071,
+      "alpha_rms": 0.0013,
+      "spectral_welch": 0.0546,
+      "alpha_n25": 0.0012,
+      "alpha_n75": 0.0013,
+      "alpha_n5": 0.0033,
+      "katz": 0.0213,
+      "alpha_std": 0.0047,
+      "beta_meancrossing": 0.034,
+      "beta_n75": 0.0007,
+      "beta_n25": 0.0006,
+      "beta_rms": 0.001,
+      "theta_std": 0.0048,
+      "beta_std": 0.0026,
+      "theta_rms": 0.0014,
+      "theta_n5": 0.004,
+      "theta_n75": 0.0007,
+      "delta_std": 0.0064,
+      "delta_rms": 0.002
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "higuchi",
+      "hjorthmobility",
+      "permen",
+      "sampen",
+      "petrosian",
+      "dfa",
+      "hjorthcomplexity",
+      "alpha_rms",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_std",
+      "alpha_n5",
+      "katz",
+      "beta_zerocrossing",
+      "beta_rms",
+      "beta_n75",
+      "beta_n25",
+      "beta_std",
+      "theta_std",
+      "theta_rms",
+      "theta_n5",
+      "delta_std",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "petrosian",
+      "hjorthcomplexity",
+      "dfa",
+      "alpha_n75",
+      "alpha_rms",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_std",
+      "alpha_n5",
+      "katz",
+      "beta_n75",
+      "beta_n25",
+      "beta_zerocrossing",
+      "beta_n5",
+      "theta_std",
+      "theta_rms",
+      "beta_std",
+      "theta_n5",
+      "delta_std",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "sampen",
+      "permen",
+      "petrosian",
+      "dfa",
+      "hjorthcomplexity",
+      "alpha_rms",
+      "alpha_n25",
+      "alpha_n75",
+      "spectral_welch",
+      "alpha_n5",
+      "katz",
+      "alpha_std",
+      "beta_meancrossing",
+      "beta_n75",
+      "beta_n25",
+      "beta_rms",
+      "beta_std",
+      "theta_std",
+      "theta_rms",
+      "theta_n5",
+      "delta_std",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "sampen",
+      "dfa",
+      "hjorthcomplexity",
+      "permen",
+      "petrosian",
+      "alpha_rms",
+      "spectral_welch",
+      "alpha_n25",
+      "alpha_std",
+      "alpha_n75",
+      "katz",
+      "beta_zerocrossing",
+      "beta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_std",
+      "theta_std",
+      "theta_rms",
+      "delta_std",
+      "theta_n5",
+      "theta_n25",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "hjorthcomplexity",
+      "dfa",
+      "alpha_rms",
+      "spectral_welch",
+      "alpha_n25",
+      "alpha_n75",
+      "alpha_n5",
+      "katz",
+      "alpha_std",
+      "beta_meancrossing",
+      "beta_n75",
+      "beta_n25",
+      "beta_rms",
+      "theta_std",
+      "beta_std",
+      "theta_rms",
+      "theta_n5",
+      "theta_n75",
+      "delta_std",
+      "delta_rms"
+     ]
+    ],
+    "seconds_per_fold": [
+     4.2,
+     4.4,
+     4.4,
+     4.3,
+     4.4
+    ]
+   },
+   "rf_hw_cw": {
+    "accuracy": [
+     0.8321,
+     0.0086
+    ],
+    "balanced_accuracy": [
+     0.8363,
+     0.0062
+    ],
+    "macro_f1": [
+     0.7601,
+     0.0084
+    ],
+    "kappa": [
+     0.5291,
+     0.0153
+    ],
+    "precision": [
+     [
+      0.5016,
+      0.963
+     ],
+     [
+      0.0151,
+      0.0031
+     ]
+    ],
+    "recall": [
+     [
+      0.8427,
+      0.8299
+     ],
+     [
+      0.0146,
+      0.0117
+     ]
+    ],
+    "f1": [
+     [
+      0.6287,
+      0.8915
+     ],
+     [
+      0.0109,
+      0.0063
+     ]
+    ],
+    "auc": [
+     [
+      0.9045,
+      0.9045
+     ],
+     [
+      0.0054,
+      0.0054
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.8427,
+      0.1573
+     ],
+     [
+      0.1701,
+      0.8299
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0146,
+      0.0146
+     ],
+     [
+      0.0117,
+      0.0117
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.8258,
+      0.8381
+     ],
+     "balanced_accuracy": [
+      0.831,
+      0.841
+     ],
+     "macro_f1": [
+      0.7522,
+      0.7671
+     ],
+     "kappa": [
+      0.5143,
+      0.5421
+     ],
+     "f1_per_class": [
+      [
+       0.6161,
+       0.6398
+      ],
+      [
+       0.887,
+       0.8959
+      ]
+     ]
+    },
+    "leaf_classes_per_fold": [
+     [
+      2448,
+      1601
+     ],
+     [
+      2774,
+      1653
+     ],
+     [
+      2620,
+      1625
+     ],
+     [
+      2625,
+      1639
+     ],
+     [
+      2766,
+      1653
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "higuchi": 0.417,
+      "hjorthmobility": 0.0385,
+      "permen": 0.0955,
+      "sampen": 0.0514,
+      "petrosian": 0.0816,
+      "dfa": 0.1081,
+      "hjorthcomplexity": 0.0455,
+      "alpha_rms": 0.0012,
+      "alpha_n25": 0.0012,
+      "spectral_welch": 0.0439,
+      "alpha_n75": 0.0012,
+      "alpha_std": 0.0057,
+      "alpha_n5": 0.0029,
+      "katz": 0.0417,
+      "beta_zerocrossing": 0.0456,
+      "beta_rms": 0.0008,
+      "beta_n75": 0.0004,
+      "beta_n25": 0.0005,
+      "beta_std": 0.0009,
+      "theta_std": 0.0063,
+      "theta_rms": 0.0015,
+      "theta_n5": 0.004,
+      "delta_std": 0.0038,
+      "theta_n75": 0.0007
+     },
+     {
+      "higuchi": 0.3972,
+      "hjorthmobility": 0.0466,
+      "approxen": 0.1038,
+      "permen": 0.0655,
+      "petrosian": 0.0892,
+      "hjorthcomplexity": 0.1052,
+      "dfa": 0.0558,
+      "alpha_n75": 0.0009,
+      "alpha_rms": 0.0018,
+      "alpha_n25": 0.0012,
+      "spectral_welch": 0.0206,
+      "alpha_std": 0.0043,
+      "alpha_n5": 0.0032,
+      "katz": 0.0204,
+      "beta_n75": 0.0009,
+      "beta_n25": 0.0007,
+      "beta_zerocrossing": 0.0597,
+      "beta_n5": 0.001,
+      "theta_std": 0.006,
+      "theta_rms": 0.0012,
+      "beta_std": 0.0019,
+      "theta_n5": 0.0051,
+      "delta_std": 0.0075,
+      "theta_n75": 0.0004
+     },
+     {
+      "higuchi": 0.3833,
+      "hjorthmobility": 0.054,
+      "sampen": 0.1198,
+      "permen": 0.0653,
+      "petrosian": 0.0919,
+      "dfa": 0.1367,
+      "hjorthcomplexity": 0.0327,
+      "alpha_rms": 0.0011,
+      "alpha_n25": 0.0008,
+      "alpha_n75": 0.0008,
+      "spectral_welch": 0.015,
+      "alpha_n5": 0.0039,
+      "katz": 0.0188,
+      "alpha_std": 0.0021,
+      "beta_meancrossing": 0.046,
+      "beta_n75": 0.0005,
+      "beta_n25": 0.0004,
+      "beta_rms": 0.0011,
+      "beta_std": 0.0019,
+      "theta_std": 0.0094,
+      "theta_rms": 0.0008,
+      "theta_n5": 0.0037,
+      "delta_std": 0.0095,
+      "theta_n75": 0.0004
+     },
+     {
+      "higuchi": 0.4002,
+      "hjorthmobility": 0.044,
+      "sampen": 0.062,
+      "dfa": 0.0862,
+      "hjorthcomplexity": 0.1306,
+      "permen": 0.0626,
+      "petrosian": 0.0872,
+      "alpha_rms": 0.0014,
+      "spectral_welch": 0.0332,
+      "alpha_n25": 0.0007,
+      "alpha_std": 0.0043,
+      "alpha_n75": 0.0009,
+      "katz": 0.0277,
+      "beta_zerocrossing": 0.0324,
+      "beta_n75": 0.0006,
+      "beta_rms": 0.0012,
+      "beta_n25": 0.0005,
+      "beta_std": 0.0018,
+      "theta_std": 0.0065,
+      "theta_rms": 0.0012,
+      "delta_std": 0.0099,
+      "theta_n5": 0.004,
+      "theta_n25": 0.0004,
+      "theta_n75": 0.0005
+     },
+     {
+      "higuchi": 0.4292,
+      "hjorthmobility": 0.052,
+      "approxen": 0.0988,
+      "permen": 0.0844,
+      "hjorthcomplexity": 0.1403,
+      "dfa": 0.0599,
+      "alpha_rms": 0.001,
+      "spectral_welch": 0.0484,
+      "alpha_n25": 0.0008,
+      "alpha_n75": 0.0011,
+      "alpha_n5": 0.0029,
+      "katz": 0.0194,
+      "alpha_std": 0.0059,
+      "beta_meancrossing": 0.0319,
+      "beta_n75": 0.0006,
+      "beta_n25": 0.0006,
+      "beta_rms": 0.0016,
+      "theta_std": 0.004,
+      "beta_std": 0.003,
+      "theta_rms": 0.0017,
+      "theta_n5": 0.0045,
+      "theta_n75": 0.0005,
+      "delta_std": 0.0055,
+      "delta_rms": 0.0022
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "higuchi",
+      "hjorthmobility",
+      "permen",
+      "sampen",
+      "petrosian",
+      "dfa",
+      "hjorthcomplexity",
+      "alpha_rms",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_std",
+      "alpha_n5",
+      "katz",
+      "beta_zerocrossing",
+      "beta_rms",
+      "beta_n75",
+      "beta_n25",
+      "beta_std",
+      "theta_std",
+      "theta_rms",
+      "theta_n5",
+      "delta_std",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "petrosian",
+      "hjorthcomplexity",
+      "dfa",
+      "alpha_n75",
+      "alpha_rms",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_std",
+      "alpha_n5",
+      "katz",
+      "beta_n75",
+      "beta_n25",
+      "beta_zerocrossing",
+      "beta_n5",
+      "theta_std",
+      "theta_rms",
+      "beta_std",
+      "theta_n5",
+      "delta_std",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "sampen",
+      "permen",
+      "petrosian",
+      "dfa",
+      "hjorthcomplexity",
+      "alpha_rms",
+      "alpha_n25",
+      "alpha_n75",
+      "spectral_welch",
+      "alpha_n5",
+      "katz",
+      "alpha_std",
+      "beta_meancrossing",
+      "beta_n75",
+      "beta_n25",
+      "beta_rms",
+      "beta_std",
+      "theta_std",
+      "theta_rms",
+      "theta_n5",
+      "delta_std",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "sampen",
+      "dfa",
+      "hjorthcomplexity",
+      "permen",
+      "petrosian",
+      "alpha_rms",
+      "spectral_welch",
+      "alpha_n25",
+      "alpha_std",
+      "alpha_n75",
+      "katz",
+      "beta_zerocrossing",
+      "beta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_std",
+      "theta_std",
+      "theta_rms",
+      "delta_std",
+      "theta_n5",
+      "theta_n25",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "hjorthcomplexity",
+      "dfa",
+      "alpha_rms",
+      "spectral_welch",
+      "alpha_n25",
+      "alpha_n75",
+      "alpha_n5",
+      "katz",
+      "alpha_std",
+      "beta_meancrossing",
+      "beta_n75",
+      "beta_n25",
+      "beta_rms",
+      "theta_std",
+      "beta_std",
+      "theta_rms",
+      "theta_n5",
+      "theta_n75",
+      "delta_std",
+      "delta_rms"
+     ]
+    ],
+    "seconds_per_fold": [
+     4.5,
+     4.6,
+     4.5,
+     4.4,
+     4.5
+    ]
+   }
+  },
+  "3class": {
+   "rf_full": {
+    "accuracy": [
+     0.7547,
+     0.0184
+    ],
+    "balanced_accuracy": [
+     0.7263,
+     0.0187
+    ],
+    "macro_f1": [
+     0.6838,
+     0.0072
+    ],
+    "kappa": [
+     0.5282,
+     0.0107
+    ],
+    "precision": [
+     [
+      0.6374,
+      0.8946,
+      0.4576
+     ],
+     [
+      0.0215,
+      0.0205,
+      0.0593
+     ]
+    ],
+    "recall": [
+     [
+      0.7567,
+      0.7752,
+      0.647
+     ],
+     [
+      0.0458,
+      0.0482,
+      0.0599
+     ]
+    ],
+    "f1": [
+     [
+      0.6908,
+      0.8295,
+      0.531
+     ],
+     [
+      0.0118,
+      0.0171,
+      0.0141
+     ]
+    ],
+    "auc": [
+     [
+      0.9213,
+      0.8655,
+      0.852
+     ],
+     [
+      0.0046,
+      0.0034,
+      0.0059
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.7567,
+      0.1768,
+      0.0665
+     ],
+     [
+      0.086,
+      0.7752,
+      0.1388
+     ],
+     [
+      0.097,
+      0.256,
+      0.647
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0458,
+      0.0585,
+      0.0176
+     ],
+     [
+      0.0128,
+      0.0482,
+      0.0375
+     ],
+     [
+      0.0118,
+      0.0708,
+      0.0599
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.749,
+      0.7604
+     ],
+     "balanced_accuracy": [
+      0.7204,
+      0.7322
+     ],
+     "macro_f1": [
+      0.6774,
+      0.69
+     ],
+     "kappa": [
+      0.5186,
+      0.5372
+     ],
+     "f1_per_class": [
+      [
+       0.6811,
+       0.7013
+      ],
+      [
+       0.8251,
+       0.8349
+      ],
+      [
+       0.5207,
+       0.5393
+      ]
+     ]
+    },
+    "params_per_fold": [
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 30,
+      "class_weight": "balanced_subsample"
+     }
+    ],
+    "leaf_classes_per_fold": [
+     [
+      907827,
+      1644970,
+      709801
+     ],
+     [
+      927963,
+      1688337,
+      715973
+     ],
+     [
+      933847,
+      1688650,
+      722145
+     ],
+     [
+      933526,
+      1689613,
+      717804
+     ],
+     [
+      2572373,
+      6277085,
+      2222180
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "higuchi": 0.1859,
+      "hjorthmobility": 0.0965,
+      "permen": 0.0907,
+      "sampen": 0.0751,
+      "petrosian": 0.0666,
+      "alpha_std": 0.0181,
+      "alpha_rms": 0.0135,
+      "alpha_n5": 0.021,
+      "alpha_n25": 0.0126,
+      "theta_std": 0.0297,
+      "theta_rms": 0.0175,
+      "spectral_welch": 0.0489,
+      "dfa": 0.085,
+      "alpha_n75": 0.0121,
+      "hjorthcomplexity": 0.0641,
+      "theta_n5": 0.0271,
+      "beta_rms": 0.0096,
+      "beta_n25": 0.0098,
+      "beta_n75": 0.0096,
+      "beta_std": 0.0118,
+      "katz": 0.0355,
+      "beta_meancrossing": 0.0354,
+      "theta_n75": 0.0116,
+      "theta_n25": 0.012
+     },
+     {
+      "higuchi": 0.1913,
+      "hjorthmobility": 0.0933,
+      "approxen": 0.0664,
+      "permen": 0.0815,
+      "petrosian": 0.0686,
+      "alpha_rms": 0.0135,
+      "alpha_std": 0.0179,
+      "alpha_n25": 0.0128,
+      "theta_std": 0.0304,
+      "alpha_n5": 0.0213,
+      "theta_rms": 0.0173,
+      "dfa": 0.0838,
+      "spectral_welch": 0.0572,
+      "alpha_n75": 0.0122,
+      "hjorthcomplexity": 0.0671,
+      "beta_rms": 0.0096,
+      "beta_n25": 0.01,
+      "theta_n5": 0.0272,
+      "katz": 0.0386,
+      "beta_std": 0.0123,
+      "beta_n75": 0.0098,
+      "beta_zerocrossing": 0.0341,
+      "theta_n75": 0.0115,
+      "theta_n25": 0.0121
+     },
+     {
+      "higuchi": 0.1955,
+      "hjorthmobility": 0.0887,
+      "sampen": 0.0747,
+      "permen": 0.0848,
+      "alpha_rms": 0.0138,
+      "petrosian": 0.0665,
+      "dfa": 0.0714,
+      "alpha_std": 0.0182,
+      "alpha_n25": 0.0129,
+      "theta_std": 0.0289,
+      "alpha_n75": 0.0123,
+      "theta_rms": 0.017,
+      "alpha_n5": 0.0217,
+      "spectral_welch": 0.0573,
+      "hjorthcomplexity": 0.0636,
+      "theta_n5": 0.0269,
+      "beta_rms": 0.0098,
+      "katz": 0.0413,
+      "beta_n75": 0.0099,
+      "beta_std": 0.0123,
+      "beta_n25": 0.0101,
+      "beta_meancrossing": 0.0385,
+      "theta_n75": 0.0118,
+      "theta_n25": 0.0123
+     },
+     {
+      "higuchi": 0.183,
+      "hjorthmobility": 0.0904,
+      "approxen": 0.0683,
+      "alpha_rms": 0.0136,
+      "permen": 0.0937,
+      "petrosian": 0.0641,
+      "alpha_std": 0.0184,
+      "dfa": 0.0817,
+      "theta_rms": 0.0172,
+      "theta_std": 0.0303,
+      "spectral_welch": 0.0552,
+      "alpha_n25": 0.013,
+      "alpha_n5": 0.0208,
+      "alpha_n75": 0.0124,
+      "hjorthcomplexity": 0.0631,
+      "theta_n5": 0.0265,
+      "katz": 0.0384,
+      "beta_rms": 0.0098,
+      "beta_n75": 0.01,
+      "beta_n25": 0.0101,
+      "beta_std": 0.0122,
+      "beta_zerocrossing": 0.0398,
+      "delta_rms": 0.0163,
+      "theta_n75": 0.0118
+     },
+     {
+      "higuchi": 0.1526,
+      "hjorthmobility": 0.0831,
+      "approxen": 0.0722,
+      "permen": 0.0791,
+      "alpha_rms": 0.0197,
+      "alpha_std": 0.0244,
+      "dfa": 0.0607,
+      "theta_std": 0.0336,
+      "alpha_n25": 0.0213,
+      "theta_rms": 0.0233,
+      "spectral_welch": 0.063,
+      "alpha_n5": 0.0272,
+      "hjorthcomplexity": 0.0741,
+      "alpha_n75": 0.0204,
+      "katz": 0.0407,
+      "theta_n5": 0.032,
+      "beta_rms": 0.0159,
+      "beta_n75": 0.0174,
+      "beta_n25": 0.0177,
+      "beta_std": 0.0186,
+      "beta_meancrossing": 0.0372,
+      "theta_n25": 0.021,
+      "theta_n75": 0.0204,
+      "delta_rms": 0.0243
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "higuchi",
+      "hjorthmobility",
+      "permen",
+      "sampen",
+      "petrosian",
+      "alpha_std",
+      "alpha_rms",
+      "alpha_n5",
+      "alpha_n25",
+      "theta_std",
+      "theta_rms",
+      "spectral_welch",
+      "dfa",
+      "alpha_n75",
+      "hjorthcomplexity",
+      "theta_n5",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std",
+      "katz",
+      "beta_meancrossing",
+      "theta_n75",
+      "theta_n25"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "petrosian",
+      "alpha_rms",
+      "alpha_std",
+      "alpha_n25",
+      "theta_std",
+      "alpha_n5",
+      "theta_rms",
+      "dfa",
+      "spectral_welch",
+      "alpha_n75",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n25",
+      "theta_n5",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "beta_zerocrossing",
+      "theta_n75",
+      "theta_n25"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "sampen",
+      "permen",
+      "alpha_rms",
+      "petrosian",
+      "dfa",
+      "alpha_std",
+      "alpha_n25",
+      "theta_std",
+      "alpha_n75",
+      "theta_rms",
+      "alpha_n5",
+      "spectral_welch",
+      "hjorthcomplexity",
+      "theta_n5",
+      "beta_rms",
+      "katz",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "beta_meancrossing",
+      "theta_n75",
+      "theta_n25"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "alpha_rms",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "theta_rms",
+      "theta_std",
+      "spectral_welch",
+      "alpha_n25",
+      "alpha_n5",
+      "alpha_n75",
+      "hjorthcomplexity",
+      "theta_n5",
+      "katz",
+      "beta_rms",
+      "beta_n75",
+      "beta_n25",
+      "beta_std",
+      "beta_zerocrossing",
+      "delta_rms",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "alpha_rms",
+      "alpha_std",
+      "dfa",
+      "theta_std",
+      "alpha_n25",
+      "theta_rms",
+      "spectral_welch",
+      "alpha_n5",
+      "hjorthcomplexity",
+      "alpha_n75",
+      "katz",
+      "theta_n5",
+      "beta_rms",
+      "beta_n75",
+      "beta_n25",
+      "beta_std",
+      "beta_meancrossing",
+      "theta_n25",
+      "theta_n75",
+      "delta_rms"
+     ]
+    ],
+    "seconds_per_fold": [
+     96.6,
+     94.7,
+     96.5,
+     96.9,
+     107.4
+    ]
+   },
+   "rf_full_nocw": {
+    "accuracy": [
+     0.7947,
+     0.0036
+    ],
+    "balanced_accuracy": [
+     0.6412,
+     0.0068
+    ],
+    "macro_f1": [
+     0.6667,
+     0.0059
+    ],
+    "kappa": [
+     0.5204,
+     0.0088
+    ],
+    "precision": [
+     [
+      0.705,
+      0.8258,
+      0.6619
+     ],
+     [
+      0.0239,
+      0.0034,
+      0.0314
+     ]
+    ],
+    "recall": [
+     [
+      0.6781,
+      0.913,
+      0.3325
+     ],
+     [
+      0.0216,
+      0.0048,
+      0.02
+     ]
+    ],
+    "f1": [
+     [
+      0.691,
+      0.8672,
+      0.4419
+     ],
+     [
+      0.0156,
+      0.0021,
+      0.0158
+     ]
+    ],
+    "auc": [
+     [
+      0.9224,
+      0.8726,
+      0.8581
+     ],
+     [
+      0.005,
+      0.0023,
+      0.0061
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.6781,
+      0.3101,
+      0.0118
+     ],
+     [
+      0.0564,
+      0.913,
+      0.0305
+     ],
+     [
+      0.0646,
+      0.603,
+      0.3325
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0216,
+      0.0189,
+      0.0029
+     ],
+     [
+      0.0073,
+      0.0048,
+      0.0056
+     ],
+     [
+      0.0064,
+      0.0202,
+      0.02
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.7913,
+      0.7983
+     ],
+     "balanced_accuracy": [
+      0.6357,
+      0.6467
+     ],
+     "macro_f1": [
+      0.6605,
+      0.673
+     ],
+     "kappa": [
+      0.5107,
+      0.5291
+     ],
+     "f1_per_class": [
+      [
+       0.6802,
+       0.7002
+      ],
+      [
+       0.8648,
+       0.8698
+      ],
+      [
+       0.4295,
+       0.4554
+      ]
+     ]
+    },
+    "params_per_fold": [
+     {
+      "max_depth": 20,
+      "class_weight": null
+     },
+     {
+      "max_depth": 20,
+      "class_weight": null
+     },
+     {
+      "max_depth": 20,
+      "class_weight": null
+     },
+     {
+      "max_depth": 20,
+      "class_weight": null
+     },
+     {
+      "max_depth": 20,
+      "class_weight": null
+     }
+    ],
+    "leaf_classes_per_fold": [
+     [
+      957006,
+      1268826,
+      687481
+     ],
+     [
+      970576,
+      1283232,
+      680954
+     ],
+     [
+      977527,
+      1292428,
+      696706
+     ],
+     [
+      963749,
+      1278285,
+      680435
+     ],
+     [
+      937167,
+      1221525,
+      648328
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "higuchi": 0.1697,
+      "hjorthmobility": 0.0886,
+      "permen": 0.0875,
+      "sampen": 0.0849,
+      "petrosian": 0.0645,
+      "alpha_std": 0.0215,
+      "alpha_rms": 0.0159,
+      "alpha_n5": 0.0257,
+      "alpha_n25": 0.0147,
+      "theta_std": 0.0328,
+      "theta_rms": 0.0196,
+      "spectral_welch": 0.0456,
+      "dfa": 0.0802,
+      "alpha_n75": 0.0138,
+      "hjorthcomplexity": 0.0558,
+      "theta_n5": 0.0307,
+      "beta_rms": 0.0115,
+      "beta_n25": 0.0122,
+      "beta_n75": 0.0118,
+      "beta_std": 0.014,
+      "katz": 0.0405,
+      "beta_meancrossing": 0.0321,
+      "theta_n75": 0.0131,
+      "theta_n25": 0.0136
+     },
+     {
+      "higuchi": 0.1649,
+      "hjorthmobility": 0.0888,
+      "approxen": 0.0841,
+      "permen": 0.0738,
+      "petrosian": 0.0625,
+      "alpha_rms": 0.0159,
+      "alpha_std": 0.0216,
+      "alpha_n25": 0.0149,
+      "theta_std": 0.0338,
+      "alpha_n5": 0.026,
+      "theta_rms": 0.0198,
+      "dfa": 0.0804,
+      "spectral_welch": 0.0581,
+      "alpha_n75": 0.0142,
+      "hjorthcomplexity": 0.0524,
+      "beta_rms": 0.0116,
+      "beta_n25": 0.0125,
+      "theta_n5": 0.0312,
+      "katz": 0.0488,
+      "beta_std": 0.0143,
+      "beta_n75": 0.0121,
+      "beta_zerocrossing": 0.0313,
+      "theta_n75": 0.0133,
+      "theta_n25": 0.0137
+     },
+     {
+      "higuchi": 0.1693,
+      "hjorthmobility": 0.0941,
+      "sampen": 0.0807,
+      "permen": 0.0781,
+      "alpha_rms": 0.0159,
+      "petrosian": 0.0659,
+      "dfa": 0.0676,
+      "alpha_std": 0.022,
+      "alpha_n25": 0.015,
+      "theta_std": 0.0319,
+      "alpha_n75": 0.0141,
+      "theta_rms": 0.0194,
+      "alpha_n5": 0.0259,
+      "spectral_welch": 0.0547,
+      "hjorthcomplexity": 0.0528,
+      "theta_n5": 0.0308,
+      "beta_rms": 0.0119,
+      "katz": 0.0506,
+      "beta_n75": 0.012,
+      "beta_std": 0.0144,
+      "beta_n25": 0.0122,
+      "beta_meancrossing": 0.0337,
+      "theta_n75": 0.0132,
+      "theta_n25": 0.0138
+     },
+     {
+      "higuchi": 0.1667,
+      "hjorthmobility": 0.0899,
+      "approxen": 0.0839,
+      "alpha_rms": 0.0157,
+      "permen": 0.0838,
+      "petrosian": 0.0605,
+      "alpha_std": 0.0217,
+      "dfa": 0.0743,
+      "theta_rms": 0.0197,
+      "theta_std": 0.0333,
+      "spectral_welch": 0.0548,
+      "alpha_n25": 0.015,
+      "alpha_n5": 0.0253,
+      "alpha_n75": 0.0141,
+      "hjorthcomplexity": 0.0529,
+      "theta_n5": 0.0305,
+      "katz": 0.0427,
+      "beta_rms": 0.0118,
+      "beta_n75": 0.012,
+      "beta_n25": 0.0123,
+      "beta_std": 0.0143,
+      "beta_zerocrossing": 0.0352,
+      "delta_rms": 0.0165,
+      "theta_n75": 0.0132
+     },
+     {
+      "higuchi": 0.1668,
+      "hjorthmobility": 0.0977,
+      "approxen": 0.0944,
+      "permen": 0.0956,
+      "alpha_rms": 0.0151,
+      "alpha_std": 0.0207,
+      "dfa": 0.0731,
+      "theta_std": 0.0312,
+      "alpha_n25": 0.0147,
+      "theta_rms": 0.0186,
+      "spectral_welch": 0.0584,
+      "alpha_n5": 0.0256,
+      "hjorthcomplexity": 0.0773,
+      "alpha_n75": 0.0138,
+      "katz": 0.0439,
+      "theta_n5": 0.0298,
+      "beta_rms": 0.0113,
+      "beta_n75": 0.0117,
+      "beta_n25": 0.0122,
+      "beta_std": 0.0138,
+      "beta_meancrossing": 0.032,
+      "theta_n25": 0.0135,
+      "theta_n75": 0.0127,
+      "delta_rms": 0.0159
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "higuchi",
+      "hjorthmobility",
+      "permen",
+      "sampen",
+      "petrosian",
+      "alpha_std",
+      "alpha_rms",
+      "alpha_n5",
+      "alpha_n25",
+      "theta_std",
+      "theta_rms",
+      "spectral_welch",
+      "dfa",
+      "alpha_n75",
+      "hjorthcomplexity",
+      "theta_n5",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std",
+      "katz",
+      "beta_meancrossing",
+      "theta_n75",
+      "theta_n25"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "petrosian",
+      "alpha_rms",
+      "alpha_std",
+      "alpha_n25",
+      "theta_std",
+      "alpha_n5",
+      "theta_rms",
+      "dfa",
+      "spectral_welch",
+      "alpha_n75",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n25",
+      "theta_n5",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "beta_zerocrossing",
+      "theta_n75",
+      "theta_n25"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "sampen",
+      "permen",
+      "alpha_rms",
+      "petrosian",
+      "dfa",
+      "alpha_std",
+      "alpha_n25",
+      "theta_std",
+      "alpha_n75",
+      "theta_rms",
+      "alpha_n5",
+      "spectral_welch",
+      "hjorthcomplexity",
+      "theta_n5",
+      "beta_rms",
+      "katz",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "beta_meancrossing",
+      "theta_n75",
+      "theta_n25"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "alpha_rms",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "theta_rms",
+      "theta_std",
+      "spectral_welch",
+      "alpha_n25",
+      "alpha_n5",
+      "alpha_n75",
+      "hjorthcomplexity",
+      "theta_n5",
+      "katz",
+      "beta_rms",
+      "beta_n75",
+      "beta_n25",
+      "beta_std",
+      "beta_zerocrossing",
+      "delta_rms",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "alpha_rms",
+      "alpha_std",
+      "dfa",
+      "theta_std",
+      "alpha_n25",
+      "theta_rms",
+      "spectral_welch",
+      "alpha_n5",
+      "hjorthcomplexity",
+      "alpha_n75",
+      "katz",
+      "theta_n5",
+      "beta_rms",
+      "beta_n75",
+      "beta_n25",
+      "beta_std",
+      "beta_meancrossing",
+      "theta_n25",
+      "theta_n75",
+      "delta_rms"
+     ]
+    ],
+    "seconds_per_fold": [
+     52.6,
+     51.3,
+     55.3,
+     50.7,
+     57.8
+    ]
+   },
+   "rf_hw": {
+    "accuracy": [
+     0.7595,
+     0.007
+    ],
+    "balanced_accuracy": [
+     0.5332,
+     0.0155
+    ],
+    "macro_f1": [
+     0.5202,
+     0.0234
+    ],
+    "kappa": [
+     0.3883,
+     0.0224
+    ],
+    "precision": [
+     [
+      0.662,
+      0.7794,
+      0.7088
+     ],
+     [
+      0.0263,
+      0.0065,
+      0.0602
+     ]
+    ],
+    "recall": [
+     [
+      0.633,
+      0.9313,
+      0.0353
+     ],
+     [
+      0.0254,
+      0.0084,
+      0.0285
+     ]
+    ],
+    "f1": [
+     [
+      0.6467,
+      0.8486,
+      0.0654
+     ],
+     [
+      0.0172,
+      0.004,
+      0.0517
+     ]
+    ],
+    "auc": [
+     [
+      0.9054,
+      0.8357,
+      0.8145
+     ],
+     [
+      0.0064,
+      0.0045,
+      0.0054
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.633,
+      0.3664,
+      0.0005
+     ],
+     [
+      0.0655,
+      0.9313,
+      0.0032
+     ],
+     [
+      0.0672,
+      0.8975,
+      0.0353
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0254,
+      0.0257,
+      0.0006
+     ],
+     [
+      0.0088,
+      0.0084,
+      0.003
+     ],
+     [
+      0.0078,
+      0.0261,
+      0.0285
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.756,
+      0.7631
+     ],
+     "balanced_accuracy": [
+      0.5289,
+      0.5375
+     ],
+     "macro_f1": [
+      0.516,
+      0.5259
+     ],
+     "kappa": [
+      0.3782,
+      0.3992
+     ],
+     "f1_per_class": [
+      [
+       0.6362,
+       0.658
+      ],
+      [
+       0.8461,
+       0.8509
+      ],
+      [
+       0.0602,
+       0.0744
+      ]
+     ]
+    },
+    "leaf_classes_per_fold": [
+     [
+      1653,
+      2526,
+      322
+     ],
+     [
+      1725,
+      2527,
+      299
+     ],
+     [
+      1650,
+      2548,
+      296
+     ],
+     [
+      1700,
+      2618,
+      287
+     ],
+     [
+      1642,
+      2595,
+      308
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "higuchi": 0.3129,
+      "hjorthmobility": 0.0476,
+      "permen": 0.181,
+      "sampen": 0.0829,
+      "petrosian": 0.0926,
+      "alpha_std": 0.0031,
+      "alpha_rms": 0.0012,
+      "alpha_n5": 0.0041,
+      "alpha_n25": 0.0009,
+      "theta_std": 0.0057,
+      "theta_rms": 0.0021,
+      "spectral_welch": 0.0308,
+      "dfa": 0.1035,
+      "alpha_n75": 0.0015,
+      "hjorthcomplexity": 0.0508,
+      "theta_n5": 0.008,
+      "beta_rms": 0.0005,
+      "beta_n25": 0.0006,
+      "beta_n75": 0.0004,
+      "beta_std": 0.0025,
+      "katz": 0.0253,
+      "beta_meancrossing": 0.0407,
+      "theta_n75": 0.0006,
+      "theta_n25": 0.0007
+     },
+     {
+      "higuchi": 0.3184,
+      "hjorthmobility": 0.0231,
+      "approxen": 0.1221,
+      "permen": 0.1191,
+      "petrosian": 0.0882,
+      "alpha_rms": 0.0017,
+      "alpha_std": 0.0028,
+      "alpha_n25": 0.001,
+      "theta_std": 0.0078,
+      "alpha_n5": 0.0046,
+      "theta_rms": 0.002,
+      "dfa": 0.1124,
+      "spectral_welch": 0.0538,
+      "alpha_n75": 0.001,
+      "hjorthcomplexity": 0.0762,
+      "beta_rms": 0.0006,
+      "beta_n25": 0.0004,
+      "theta_n5": 0.0045,
+      "katz": 0.0257,
+      "beta_std": 0.0015,
+      "beta_n75": 0.0005,
+      "beta_zerocrossing": 0.031,
+      "theta_n75": 0.0007,
+      "theta_n25": 0.0009
+     },
+     {
+      "higuchi": 0.2967,
+      "hjorthmobility": 0.0648,
+      "sampen": 0.1416,
+      "permen": 0.1321,
+      "alpha_rms": 0.0011,
+      "petrosian": 0.0701,
+      "dfa": 0.0536,
+      "alpha_std": 0.0038,
+      "alpha_n25": 0.0012,
+      "theta_std": 0.0067,
+      "alpha_n75": 0.0006,
+      "theta_rms": 0.0029,
+      "alpha_n5": 0.0034,
+      "spectral_welch": 0.0379,
+      "hjorthcomplexity": 0.0547,
+      "theta_n5": 0.0089,
+      "beta_rms": 0.001,
+      "katz": 0.0786,
+      "beta_n75": 0.0004,
+      "beta_std": 0.0019,
+      "beta_n25": 0.0004,
+      "beta_meancrossing": 0.0366,
+      "theta_n75": 0.0005,
+      "theta_n25": 0.0006
+     },
+     {
+      "higuchi": 0.3213,
+      "hjorthmobility": 0.0404,
+      "approxen": 0.1471,
+      "alpha_rms": 0.0012,
+      "permen": 0.1293,
+      "petrosian": 0.0778,
+      "alpha_std": 0.0037,
+      "dfa": 0.1199,
+      "theta_rms": 0.0026,
+      "theta_std": 0.0074,
+      "spectral_welch": 0.0366,
+      "alpha_n25": 0.0008,
+      "alpha_n5": 0.0034,
+      "alpha_n75": 0.0009,
+      "hjorthcomplexity": 0.0353,
+      "theta_n5": 0.0058,
+      "katz": 0.0216,
+      "beta_rms": 0.0009,
+      "beta_n75": 0.0003,
+      "beta_n25": 0.0004,
+      "beta_std": 0.0021,
+      "beta_zerocrossing": 0.0377,
+      "delta_rms": 0.0025,
+      "theta_n75": 0.0008
+     },
+     {
+      "higuchi": 0.3569,
+      "hjorthmobility": 0.0744,
+      "approxen": 0.1942,
+      "permen": 0.1065,
+      "alpha_rms": 0.0011,
+      "alpha_std": 0.0033,
+      "dfa": 0.0751,
+      "theta_std": 0.0074,
+      "alpha_n25": 0.0009,
+      "theta_rms": 0.002,
+      "spectral_welch": 0.0439,
+      "alpha_n5": 0.004,
+      "hjorthcomplexity": 0.0523,
+      "alpha_n75": 0.001,
+      "katz": 0.0293,
+      "theta_n5": 0.0053,
+      "beta_rms": 0.001,
+      "beta_n75": 0.0006,
+      "beta_n25": 0.0006,
+      "beta_std": 0.0016,
+      "beta_meancrossing": 0.035,
+      "theta_n25": 0.0005,
+      "theta_n75": 0.0007,
+      "delta_rms": 0.0024
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "higuchi",
+      "hjorthmobility",
+      "permen",
+      "sampen",
+      "petrosian",
+      "alpha_std",
+      "alpha_rms",
+      "alpha_n5",
+      "alpha_n25",
+      "theta_std",
+      "theta_rms",
+      "spectral_welch",
+      "dfa",
+      "alpha_n75",
+      "hjorthcomplexity",
+      "theta_n5",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std",
+      "katz",
+      "beta_meancrossing",
+      "theta_n75",
+      "theta_n25"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "petrosian",
+      "alpha_rms",
+      "alpha_std",
+      "alpha_n25",
+      "theta_std",
+      "alpha_n5",
+      "theta_rms",
+      "dfa",
+      "spectral_welch",
+      "alpha_n75",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n25",
+      "theta_n5",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "beta_zerocrossing",
+      "theta_n75",
+      "theta_n25"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "sampen",
+      "permen",
+      "alpha_rms",
+      "petrosian",
+      "dfa",
+      "alpha_std",
+      "alpha_n25",
+      "theta_std",
+      "alpha_n75",
+      "theta_rms",
+      "alpha_n5",
+      "spectral_welch",
+      "hjorthcomplexity",
+      "theta_n5",
+      "beta_rms",
+      "katz",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "beta_meancrossing",
+      "theta_n75",
+      "theta_n25"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "alpha_rms",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "theta_rms",
+      "theta_std",
+      "spectral_welch",
+      "alpha_n25",
+      "alpha_n5",
+      "alpha_n75",
+      "hjorthcomplexity",
+      "theta_n5",
+      "katz",
+      "beta_rms",
+      "beta_n75",
+      "beta_n25",
+      "beta_std",
+      "beta_zerocrossing",
+      "delta_rms",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "alpha_rms",
+      "alpha_std",
+      "dfa",
+      "theta_std",
+      "alpha_n25",
+      "theta_rms",
+      "spectral_welch",
+      "alpha_n5",
+      "hjorthcomplexity",
+      "alpha_n75",
+      "katz",
+      "theta_n5",
+      "beta_rms",
+      "beta_n75",
+      "beta_n25",
+      "beta_std",
+      "beta_meancrossing",
+      "theta_n25",
+      "theta_n75",
+      "delta_rms"
+     ]
+    ],
+    "seconds_per_fold": [
+     4.2,
+     4.4,
+     4.4,
+     4.5,
+     4.6
+    ]
+   },
+   "rf_hw_cw": {
+    "accuracy": [
+     0.6412,
+     0.0033
+    ],
+    "balanced_accuracy": [
+     0.6994,
+     0.0049
+    ],
+    "macro_f1": [
+     0.5978,
+     0.0017
+    ],
+    "kappa": [
+     0.4102,
+     0.0032
+    ],
+    "precision": [
+     [
+      0.5194,
+      0.9278,
+      0.3206
+     ],
+     [
+      0.0156,
+      0.0029,
+      0.0107
+     ]
+    ],
+    "recall": [
+     [
+      0.8175,
+      0.5886,
+      0.6921
+     ],
+     [
+      0.016,
+      0.0077,
+      0.0091
+     ]
+    ],
+    "f1": [
+     [
+      0.635,
+      0.7202,
+      0.4381
+     ],
+     [
+      0.0128,
+      0.0053,
+      0.0083
+     ]
+    ],
+    "auc": [
+     [
+      0.9039,
+      0.8338,
+      0.8048
+     ],
+     [
+      0.0071,
+      0.0024,
+      0.0054
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.8175,
+      0.0682,
+      0.1143
+     ],
+     [
+      0.1529,
+      0.5886,
+      0.2585
+     ],
+     [
+      0.1573,
+      0.1506,
+      0.6921
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.016,
+      0.0044,
+      0.0132
+     ],
+     [
+      0.011,
+      0.0077,
+      0.0171
+     ],
+     [
+      0.0062,
+      0.0071,
+      0.0091
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6328,
+      0.6496
+     ],
+     "balanced_accuracy": [
+      0.6934,
+      0.7057
+     ],
+     "macro_f1": [
+      0.5904,
+      0.6054
+     ],
+     "kappa": [
+      0.4003,
+      0.4206
+     ],
+     "f1_per_class": [
+      [
+       0.623,
+       0.6463
+      ],
+      [
+       0.7113,
+       0.729
+      ],
+      [
+       0.4284,
+       0.4467
+      ]
+     ]
+    },
+    "leaf_classes_per_fold": [
+     [
+      2405,
+      1228,
+      947
+     ],
+     [
+      2484,
+      1264,
+      847
+     ],
+     [
+      2348,
+      1270,
+      923
+     ],
+     [
+      2555,
+      1239,
+      851
+     ],
+     [
+      2362,
+      1127,
+      889
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "higuchi": 0.3432,
+      "hjorthmobility": 0.0476,
+      "permen": 0.1524,
+      "sampen": 0.1011,
+      "petrosian": 0.0766,
+      "alpha_std": 0.0023,
+      "alpha_rms": 0.0011,
+      "alpha_n5": 0.0045,
+      "alpha_n25": 0.0005,
+      "theta_std": 0.0083,
+      "theta_rms": 0.0026,
+      "spectral_welch": 0.0475,
+      "dfa": 0.0792,
+      "alpha_n75": 0.0008,
+      "hjorthcomplexity": 0.0652,
+      "theta_n5": 0.0074,
+      "beta_rms": 0.0007,
+      "beta_n25": 0.0006,
+      "beta_n75": 0.0003,
+      "beta_std": 0.0017,
+      "katz": 0.0171,
+      "beta_meancrossing": 0.038,
+      "theta_n75": 0.0006,
+      "theta_n25": 0.0007
+     },
+     {
+      "higuchi": 0.3204,
+      "hjorthmobility": 0.0592,
+      "approxen": 0.0999,
+      "permen": 0.1207,
+      "petrosian": 0.0806,
+      "alpha_rms": 0.0017,
+      "alpha_std": 0.0029,
+      "alpha_n25": 0.0008,
+      "theta_std": 0.0079,
+      "alpha_n5": 0.0045,
+      "theta_rms": 0.002,
+      "dfa": 0.1435,
+      "spectral_welch": 0.0527,
+      "alpha_n75": 0.0008,
+      "hjorthcomplexity": 0.0449,
+      "beta_rms": 0.0004,
+      "beta_n25": 0.0004,
+      "theta_n5": 0.007,
+      "katz": 0.0146,
+      "beta_std": 0.0017,
+      "beta_n75": 0.0006,
+      "beta_zerocrossing": 0.0318,
+      "theta_n75": 0.0004,
+      "theta_n25": 0.0006
+     },
+     {
+      "higuchi": 0.3372,
+      "hjorthmobility": 0.0866,
+      "sampen": 0.116,
+      "permen": 0.1222,
+      "alpha_rms": 0.0014,
+      "petrosian": 0.063,
+      "dfa": 0.0787,
+      "alpha_std": 0.0023,
+      "alpha_n25": 0.0008,
+      "theta_std": 0.0065,
+      "alpha_n75": 0.0008,
+      "theta_rms": 0.0023,
+      "alpha_n5": 0.0033,
+      "spectral_welch": 0.0216,
+      "hjorthcomplexity": 0.0461,
+      "theta_n5": 0.0089,
+      "beta_rms": 0.0007,
+      "katz": 0.0603,
+      "beta_n75": 0.0004,
+      "beta_std": 0.0014,
+      "beta_n25": 0.0004,
+      "beta_meancrossing": 0.0383,
+      "theta_n75": 0.0004,
+      "theta_n25": 0.0006
+     },
+     {
+      "higuchi": 0.3019,
+      "hjorthmobility": 0.0659,
+      "approxen": 0.1061,
+      "alpha_rms": 0.0012,
+      "permen": 0.1363,
+      "petrosian": 0.0709,
+      "alpha_std": 0.0031,
+      "dfa": 0.125,
+      "theta_rms": 0.0017,
+      "theta_std": 0.0105,
+      "spectral_welch": 0.0579,
+      "alpha_n25": 0.0006,
+      "alpha_n5": 0.0034,
+      "alpha_n75": 0.0005,
+      "hjorthcomplexity": 0.0516,
+      "theta_n5": 0.008,
+      "katz": 0.0196,
+      "beta_rms": 0.0009,
+      "beta_n75": 0.0005,
+      "beta_n25": 0.0005,
+      "beta_std": 0.0016,
+      "beta_zerocrossing": 0.03,
+      "delta_rms": 0.0019,
+      "theta_n75": 0.0005
+     },
+     {
+      "higuchi": 0.3806,
+      "hjorthmobility": 0.0364,
+      "approxen": 0.1882,
+      "permen": 0.1124,
+      "alpha_rms": 0.0007,
+      "alpha_std": 0.0025,
+      "dfa": 0.0774,
+      "theta_std": 0.0069,
+      "alpha_n25": 0.0007,
+      "theta_rms": 0.0021,
+      "spectral_welch": 0.0593,
+      "alpha_n5": 0.0022,
+      "hjorthcomplexity": 0.0628,
+      "alpha_n75": 0.0005,
+      "katz": 0.011,
+      "theta_n5": 0.0066,
+      "beta_rms": 0.0007,
+      "beta_n75": 0.0004,
+      "beta_n25": 0.0007,
+      "beta_std": 0.0025,
+      "beta_meancrossing": 0.0424,
+      "theta_n25": 0.0005,
+      "theta_n75": 0.0004,
+      "delta_rms": 0.0019
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "higuchi",
+      "hjorthmobility",
+      "permen",
+      "sampen",
+      "petrosian",
+      "alpha_std",
+      "alpha_rms",
+      "alpha_n5",
+      "alpha_n25",
+      "theta_std",
+      "theta_rms",
+      "spectral_welch",
+      "dfa",
+      "alpha_n75",
+      "hjorthcomplexity",
+      "theta_n5",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std",
+      "katz",
+      "beta_meancrossing",
+      "theta_n75",
+      "theta_n25"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "petrosian",
+      "alpha_rms",
+      "alpha_std",
+      "alpha_n25",
+      "theta_std",
+      "alpha_n5",
+      "theta_rms",
+      "dfa",
+      "spectral_welch",
+      "alpha_n75",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n25",
+      "theta_n5",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "beta_zerocrossing",
+      "theta_n75",
+      "theta_n25"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "sampen",
+      "permen",
+      "alpha_rms",
+      "petrosian",
+      "dfa",
+      "alpha_std",
+      "alpha_n25",
+      "theta_std",
+      "alpha_n75",
+      "theta_rms",
+      "alpha_n5",
+      "spectral_welch",
+      "hjorthcomplexity",
+      "theta_n5",
+      "beta_rms",
+      "katz",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "beta_meancrossing",
+      "theta_n75",
+      "theta_n25"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "alpha_rms",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "theta_rms",
+      "theta_std",
+      "spectral_welch",
+      "alpha_n25",
+      "alpha_n5",
+      "alpha_n75",
+      "hjorthcomplexity",
+      "theta_n5",
+      "katz",
+      "beta_rms",
+      "beta_n75",
+      "beta_n25",
+      "beta_std",
+      "beta_zerocrossing",
+      "delta_rms",
+      "theta_n75"
+     ],
+     [
+      "higuchi",
+      "hjorthmobility",
+      "approxen",
+      "permen",
+      "alpha_rms",
+      "alpha_std",
+      "dfa",
+      "theta_std",
+      "alpha_n25",
+      "theta_rms",
+      "spectral_welch",
+      "alpha_n5",
+      "hjorthcomplexity",
+      "alpha_n75",
+      "katz",
+      "theta_n5",
+      "beta_rms",
+      "beta_n75",
+      "beta_n25",
+      "beta_std",
+      "beta_meancrossing",
+      "theta_n25",
+      "theta_n75",
+      "delta_rms"
+     ]
+    ],
+    "seconds_per_fold": [
+     4.6,
+     4.6,
+     4.4,
+     4.6,
+     4.6
+    ]
+   }
+  },
+  "5class": {
+   "rf_full": {
+    "accuracy": [
+     0.6378,
+     0.0033
+    ],
+    "balanced_accuracy": [
+     0.5944,
+     0.0026
+    ],
+    "macro_f1": [
+     0.5545,
+     0.0028
+    ],
+    "kappa": [
+     0.4777,
+     0.004
+    ],
+    "precision": [
+     [
+      0.6333,
+      0.2485,
+      0.8365,
+      0.4536,
+      0.4862
+     ],
+     [
+      0.0218,
+      0.0051,
+      0.0035,
+      0.0078,
+      0.0181
+     ]
+    ],
+    "recall": [
+     [
+      0.7517,
+      0.291,
+      0.6801,
+      0.6892,
+      0.5601
+     ],
+     [
+      0.0171,
+      0.0143,
+      0.0062,
+      0.0208,
+      0.0172
+     ]
+    ],
+    "f1": [
+     [
+      0.6872,
+      0.268,
+      0.7502,
+      0.5469,
+      0.5202
+     ],
+     [
+      0.0144,
+      0.0074,
+      0.0038,
+      0.006,
+      0.0099
+     ]
+    ],
+    "auc": [
+     [
+      0.9192,
+      0.7545,
+      0.8519,
+      0.9159,
+      0.851
+     ],
+     [
+      0.0044,
+      0.0048,
+      0.0032,
+      0.0047,
+      0.0054
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.7517,
+      0.1016,
+      0.0961,
+      0.0121,
+      0.0385
+     ],
+     [
+      0.1972,
+      0.291,
+      0.2196,
+      0.0237,
+      0.2684
+     ],
+     [
+      0.0719,
+      0.0831,
+      0.6801,
+      0.0786,
+      0.0864
+     ],
+     [
+      0.0515,
+      0.0293,
+      0.2145,
+      0.6892,
+      0.0155
+     ],
+     [
+      0.0908,
+      0.1773,
+      0.1524,
+      0.0194,
+      0.5601
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0171,
+      0.0076,
+      0.0041,
+      0.0008,
+      0.0055
+     ],
+     [
+      0.0188,
+      0.0143,
+      0.0063,
+      0.0011,
+      0.0254
+     ],
+     [
+      0.0086,
+      0.0057,
+      0.0062,
+      0.0048,
+      0.0081
+     ],
+     [
+      0.0056,
+      0.0032,
+      0.021,
+      0.0208,
+      0.003
+     ],
+     [
+      0.0082,
+      0.017,
+      0.0079,
+      0.0011,
+      0.0172
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6315,
+      0.6437
+     ],
+     "balanced_accuracy": [
+      0.5879,
+      0.6002
+     ],
+     "macro_f1": [
+      0.5482,
+      0.5604
+     ],
+     "kappa": [
+      0.4692,
+      0.4857
+     ],
+     "f1_per_class": [
+      [
+       0.6764,
+       0.6971
+      ],
+      [
+       0.2615,
+       0.2739
+      ],
+      [
+       0.7449,
+       0.7557
+      ],
+      [
+       0.5333,
+       0.5606
+      ],
+      [
+       0.5094,
+       0.5304
+      ]
+     ]
+    },
+    "params_per_fold": [
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     }
+    ],
+    "leaf_classes_per_fold": [
+     [
+      851398,
+      682768,
+      1557945,
+      381450,
+      605015
+     ],
+     [
+      842718,
+      675476,
+      1499819,
+      371018,
+      584096
+     ],
+     [
+      854329,
+      684055,
+      1537928,
+      370580,
+      599233
+     ],
+     [
+      851385,
+      676008,
+      1533111,
+      377867,
+      586036
+     ],
+     [
+      877456,
+      695701,
+      1513774,
+      365061,
+      613850
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "hjorthmobility": 0.1199,
+      "higuchi": 0.1163,
+      "approxen": 0.0835,
+      "theta_rms": 0.0239,
+      "alpha_rms": 0.016,
+      "theta_std": 0.0302,
+      "permen": 0.0778,
+      "petrosian": 0.072,
+      "alpha_std": 0.0193,
+      "dfa": 0.0746,
+      "spectral_welch": 0.0776,
+      "alpha_n25": 0.0153,
+      "theta_n5": 0.0371,
+      "alpha_n5": 0.0252,
+      "alpha_n75": 0.0145,
+      "theta_n75": 0.0162,
+      "theta_n25": 0.0175,
+      "hjorthcomplexity": 0.0559,
+      "beta_rms": 0.011,
+      "beta_n75": 0.0114,
+      "beta_std": 0.0132,
+      "beta_n25": 0.0116,
+      "delta_rms": 0.0194,
+      "katz": 0.0406
+     },
+     {
+      "hjorthmobility": 0.1058,
+      "approxen": 0.0782,
+      "higuchi": 0.1337,
+      "theta_rms": 0.0235,
+      "alpha_rms": 0.0158,
+      "theta_std": 0.03,
+      "permen": 0.075,
+      "alpha_std": 0.0189,
+      "petrosian": 0.0661,
+      "dfa": 0.0825,
+      "spectral_welch": 0.0842,
+      "alpha_n25": 0.015,
+      "theta_n5": 0.0371,
+      "alpha_n75": 0.0146,
+      "alpha_n5": 0.0255,
+      "theta_n25": 0.0174,
+      "hjorthcomplexity": 0.0555,
+      "katz": 0.0393,
+      "theta_n75": 0.0162,
+      "beta_rms": 0.011,
+      "delta_rms": 0.0192,
+      "beta_n25": 0.0114,
+      "beta_n75": 0.0113,
+      "beta_std": 0.0131
+     },
+     {
+      "hjorthmobility": 0.1077,
+      "higuchi": 0.1229,
+      "approxen": 0.0873,
+      "theta_rms": 0.0238,
+      "alpha_rms": 0.016,
+      "theta_std": 0.0302,
+      "alpha_std": 0.0194,
+      "permen": 0.0859,
+      "petrosian": 0.0623,
+      "dfa": 0.0774,
+      "alpha_n25": 0.0154,
+      "spectral_welch": 0.073,
+      "alpha_n5": 0.0261,
+      "theta_n5": 0.0371,
+      "alpha_n75": 0.0146,
+      "theta_n75": 0.016,
+      "theta_n25": 0.0175,
+      "hjorthcomplexity": 0.0585,
+      "beta_n25": 0.0117,
+      "beta_rms": 0.011,
+      "beta_n75": 0.0114,
+      "beta_std": 0.0131,
+      "delta_rms": 0.0194,
+      "katz": 0.0421
+     },
+     {
+      "sampen": 0.0872,
+      "theta_rms": 0.0249,
+      "higuchi": 0.1343,
+      "hjorthmobility": 0.1126,
+      "alpha_rms": 0.0178,
+      "theta_std": 0.031,
+      "alpha_std": 0.0214,
+      "permen": 0.0813,
+      "dfa": 0.068,
+      "petrosian": 0.0711,
+      "spectral_welch": 0.0792,
+      "alpha_n25": 0.0159,
+      "theta_n5": 0.0376,
+      "alpha_n75": 0.0154,
+      "theta_n75": 0.017,
+      "hjorthcomplexity": 0.0601,
+      "theta_n25": 0.0184,
+      "beta_n25": 0.0118,
+      "beta_rms": 0.0115,
+      "delta_rms": 0.0194,
+      "katz": 0.0386,
+      "beta_std": 0.0138,
+      "beta_n75": 0.0116,
+      "theta_var": 0.0001
+     },
+     {
+      "hjorthmobility": 0.1251,
+      "higuchi": 0.1275,
+      "approxen": 0.0899,
+      "theta_rms": 0.0237,
+      "alpha_rms": 0.0155,
+      "theta_std": 0.0294,
+      "alpha_std": 0.0188,
+      "petrosian": 0.0971,
+      "dfa": 0.0701,
+      "spectral_welch": 0.0856,
+      "theta_n5": 0.0378,
+      "alpha_n5": 0.0249,
+      "alpha_n75": 0.0144,
+      "alpha_n25": 0.0152,
+      "theta_n25": 0.0181,
+      "katz": 0.0364,
+      "hjorthcomplexity": 0.0594,
+      "theta_n75": 0.0162,
+      "beta_rms": 0.011,
+      "beta_n25": 0.0116,
+      "beta_n75": 0.0115,
+      "delta_rms": 0.0191,
+      "beta_std": 0.0132,
+      "beta_zerocrossing": 0.0287
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     93.9,
+     96.5,
+     97.3,
+     99.9,
+     95.2
+    ]
+   },
+   "rf_full_nocw": {
+    "accuracy": [
+     0.6915,
+     0.0021
+    ],
+    "balanced_accuracy": [
+     0.5126,
+     0.0039
+    ],
+    "macro_f1": [
+     0.5242,
+     0.003
+    ],
+    "kappa": [
+     0.4894,
+     0.0028
+    ],
+    "precision": [
+     [
+      0.6509,
+      0.3261,
+      0.7369,
+      0.693,
+      0.5631
+     ],
+     [
+      0.0193,
+      0.0227,
+      0.0032,
+      0.0212,
+      0.022
+     ]
+    ],
+    "recall": [
+     [
+      0.7382,
+      0.0557,
+      0.8789,
+      0.4099,
+      0.4804
+     ],
+     [
+      0.0163,
+      0.0049,
+      0.0067,
+      0.0245,
+      0.0114
+     ]
+    ],
+    "f1": [
+     [
+      0.6916,
+      0.0949,
+      0.8016,
+      0.5147,
+      0.5182
+     ],
+     [
+      0.012,
+      0.0068,
+      0.0021,
+      0.0208,
+      0.0109
+     ]
+    ],
+    "auc": [
+     [
+      0.921,
+      0.7638,
+      0.8605,
+      0.9149,
+      0.8576
+     ],
+     [
+      0.0039,
+      0.0038,
+      0.0035,
+      0.0043,
+      0.0058
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.7382,
+      0.018,
+      0.2061,
+      0.0028,
+      0.0349
+     ],
+     [
+      0.1998,
+      0.0557,
+      0.4982,
+      0.0053,
+      0.241
+     ],
+     [
+      0.0588,
+      0.0072,
+      0.8789,
+      0.0172,
+      0.0379
+     ],
+     [
+      0.0434,
+      0.0027,
+      0.5353,
+      0.4099,
+      0.0087
+     ],
+     [
+      0.0949,
+      0.0329,
+      0.3877,
+      0.0041,
+      0.4804
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0163,
+      0.0029,
+      0.0102,
+      0.0004,
+      0.0057
+     ],
+     [
+      0.0172,
+      0.0049,
+      0.0074,
+      0.0012,
+      0.0196
+     ],
+     [
+      0.0072,
+      0.0017,
+      0.0067,
+      0.0018,
+      0.0049
+     ],
+     [
+      0.0054,
+      0.0004,
+      0.025,
+      0.0245,
+      0.0023
+     ],
+     [
+      0.0077,
+      0.0046,
+      0.0132,
+      0.001,
+      0.0114
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6864,
+      0.6969
+     ],
+     "balanced_accuracy": [
+      0.5067,
+      0.5183
+     ],
+     "macro_f1": [
+      0.518,
+      0.5302
+     ],
+     "kappa": [
+      0.4809,
+      0.4978
+     ],
+     "f1_per_class": [
+      [
+       0.6816,
+       0.702
+      ],
+      [
+       0.0906,
+       0.0993
+      ],
+      [
+       0.7974,
+       0.8056
+      ],
+      [
+       0.4975,
+       0.5328
+      ],
+      [
+       0.5076,
+       0.5287
+      ]
+     ]
+    },
+    "params_per_fold": [
+     {
+      "max_depth": 20,
+      "class_weight": null
+     },
+     {
+      "max_depth": 20,
+      "class_weight": null
+     },
+     {
+      "max_depth": 20,
+      "class_weight": null
+     },
+     {
+      "max_depth": 20,
+      "class_weight": null
+     },
+     {
+      "max_depth": 20,
+      "class_weight": null
+     }
+    ],
+    "leaf_classes_per_fold": [
+     [
+      926084,
+      728949,
+      1345466,
+      386757,
+      657006
+     ],
+     [
+      898265,
+      703605,
+      1298376,
+      374218,
+      616522
+     ],
+     [
+      914569,
+      716373,
+      1332043,
+      383673,
+      642158
+     ],
+     [
+      911729,
+      705041,
+      1324765,
+      380679,
+      626700
+     ],
+     [
+      952214,
+      738201,
+      1314128,
+      359581,
+      654402
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "hjorthmobility": 0.1008,
+      "higuchi": 0.1278,
+      "approxen": 0.0858,
+      "theta_rms": 0.0245,
+      "alpha_rms": 0.0177,
+      "theta_std": 0.0342,
+      "permen": 0.0716,
+      "petrosian": 0.0672,
+      "alpha_std": 0.0225,
+      "dfa": 0.0776,
+      "spectral_welch": 0.0732,
+      "alpha_n25": 0.0163,
+      "theta_n5": 0.0373,
+      "alpha_n5": 0.0278,
+      "alpha_n75": 0.0154,
+      "theta_n75": 0.0163,
+      "theta_n25": 0.0174,
+      "hjorthcomplexity": 0.0493,
+      "beta_rms": 0.0119,
+      "beta_n75": 0.0125,
+      "beta_std": 0.0141,
+      "beta_n25": 0.0128,
+      "delta_rms": 0.0192,
+      "katz": 0.0468
+     },
+     {
+      "hjorthmobility": 0.1071,
+      "approxen": 0.0803,
+      "higuchi": 0.1315,
+      "theta_rms": 0.0241,
+      "alpha_rms": 0.0173,
+      "theta_std": 0.0341,
+      "permen": 0.0745,
+      "alpha_std": 0.0218,
+      "petrosian": 0.0619,
+      "dfa": 0.0858,
+      "spectral_welch": 0.0672,
+      "alpha_n25": 0.0162,
+      "theta_n5": 0.0376,
+      "alpha_n75": 0.0152,
+      "alpha_n5": 0.0273,
+      "theta_n25": 0.0176,
+      "hjorthcomplexity": 0.0523,
+      "katz": 0.0428,
+      "theta_n75": 0.016,
+      "beta_rms": 0.0118,
+      "delta_rms": 0.019,
+      "beta_n25": 0.0123,
+      "beta_n75": 0.0121,
+      "beta_std": 0.014
+     },
+     {
+      "hjorthmobility": 0.0965,
+      "higuchi": 0.1254,
+      "approxen": 0.0895,
+      "theta_rms": 0.024,
+      "alpha_rms": 0.0177,
+      "theta_std": 0.0337,
+      "alpha_std": 0.0224,
+      "permen": 0.0838,
+      "petrosian": 0.057,
+      "dfa": 0.0771,
+      "alpha_n25": 0.0165,
+      "spectral_welch": 0.0648,
+      "alpha_n5": 0.0279,
+      "theta_n5": 0.0378,
+      "alpha_n75": 0.0154,
+      "theta_n75": 0.0164,
+      "theta_n25": 0.0179,
+      "hjorthcomplexity": 0.0575,
+      "beta_n25": 0.0126,
+      "beta_rms": 0.012,
+      "beta_n75": 0.0123,
+      "beta_std": 0.0143,
+      "delta_rms": 0.0194,
+      "katz": 0.0482
+     },
+     {
+      "sampen": 0.0941,
+      "theta_rms": 0.0254,
+      "higuchi": 0.1378,
+      "hjorthmobility": 0.098,
+      "alpha_rms": 0.0197,
+      "theta_std": 0.0348,
+      "alpha_std": 0.0244,
+      "permen": 0.0718,
+      "dfa": 0.0719,
+      "petrosian": 0.0723,
+      "spectral_welch": 0.071,
+      "alpha_n25": 0.017,
+      "theta_n5": 0.0396,
+      "alpha_n75": 0.0164,
+      "theta_n75": 0.0169,
+      "hjorthcomplexity": 0.055,
+      "theta_n25": 0.0189,
+      "beta_n25": 0.0128,
+      "beta_rms": 0.0125,
+      "delta_rms": 0.02,
+      "katz": 0.0419,
+      "beta_std": 0.0151,
+      "beta_n75": 0.0126,
+      "theta_var": 0.0001
+     },
+     {
+      "hjorthmobility": 0.1019,
+      "higuchi": 0.1362,
+      "approxen": 0.0973,
+      "theta_rms": 0.0237,
+      "alpha_rms": 0.0167,
+      "theta_std": 0.0332,
+      "alpha_std": 0.0213,
+      "petrosian": 0.0904,
+      "dfa": 0.0768,
+      "spectral_welch": 0.0721,
+      "theta_n5": 0.0371,
+      "alpha_n5": 0.027,
+      "alpha_n75": 0.0151,
+      "alpha_n25": 0.0161,
+      "theta_n25": 0.0179,
+      "katz": 0.0421,
+      "hjorthcomplexity": 0.0589,
+      "theta_n75": 0.0163,
+      "beta_rms": 0.0118,
+      "beta_n25": 0.0126,
+      "beta_n75": 0.0123,
+      "delta_rms": 0.019,
+      "beta_std": 0.0141,
+      "beta_zerocrossing": 0.03
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     53.1,
+     76.0,
+     35.4,
+     43.3,
+     48.9
+    ]
+   },
+   "rf_hw": {
+    "accuracy": [
+     0.6526,
+     0.0048
+    ],
+    "balanced_accuracy": [
+     0.4378,
+     0.0054
+    ],
+    "macro_f1": [
+     0.4444,
+     0.0053
+    ],
+    "kappa": [
+     0.4027,
+     0.0113
+    ],
+    "precision": [
+     [
+      0.5915,
+      0.3215,
+      0.6865,
+      0.7231,
+      0.5037
+     ],
+     [
+      0.0194,
+      0.0151,
+      0.0077,
+      0.0282,
+      0.0156
+     ]
+    ],
+    "recall": [
+     [
+      0.7268,
+      0.0159,
+      0.8844,
+      0.2985,
+      0.2636
+     ],
+     [
+      0.0169,
+      0.008,
+      0.0077,
+      0.0199,
+      0.0299
+     ]
+    ],
+    "f1": [
+     [
+      0.6519,
+      0.03,
+      0.7729,
+      0.4222,
+      0.345
+     ],
+     [
+      0.0125,
+      0.0145,
+      0.0045,
+      0.0214,
+      0.0247
+     ]
+    ],
+    "auc": [
+     [
+      0.9033,
+      0.7464,
+      0.8212,
+      0.8928,
+      0.8147
+     ],
+     [
+      0.0042,
+      0.0053,
+      0.0046,
+      0.0048,
+      0.0053
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.7268,
+      0.0052,
+      0.2417,
+      0.0014,
+      0.025
+     ],
+     [
+      0.2487,
+      0.0159,
+      0.5697,
+      0.0026,
+      0.1631
+     ],
+     [
+      0.0758,
+      0.0018,
+      0.8844,
+      0.0112,
+      0.0268
+     ],
+     [
+      0.0553,
+      0.0007,
+      0.6364,
+      0.2985,
+      0.0091
+     ],
+     [
+      0.1188,
+      0.0112,
+      0.6044,
+      0.002,
+      0.2636
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0169,
+      0.002,
+      0.0165,
+      0.0003,
+      0.0028
+     ],
+     [
+      0.0198,
+      0.008,
+      0.0267,
+      0.0008,
+      0.0202
+     ],
+     [
+      0.0096,
+      0.001,
+      0.0077,
+      0.0016,
+      0.0061
+     ],
+     [
+      0.0051,
+      0.0003,
+      0.0214,
+      0.0199,
+      0.0027
+     ],
+     [
+      0.007,
+      0.0067,
+      0.0343,
+      0.0006,
+      0.0299
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6474,
+      0.6576
+     ],
+     "balanced_accuracy": [
+      0.4325,
+      0.4434
+     ],
+     "macro_f1": [
+      0.4383,
+      0.4511
+     ],
+     "kappa": [
+      0.3941,
+      0.4116
+     ],
+     "f1_per_class": [
+      [
+       0.6398,
+       0.6628
+      ],
+      [
+       0.028,
+       0.0325
+      ],
+      [
+       0.769,
+       0.7767
+      ],
+      [
+       0.3993,
+       0.4432
+      ],
+      [
+       0.3353,
+       0.3563
+      ]
+     ]
+    },
+    "leaf_classes_per_fold": [
+     [
+      1582,
+      224,
+      2410,
+      382,
+      304
+     ],
+     [
+      1490,
+      260,
+      2375,
+      376,
+      293
+     ],
+     [
+      1656,
+      204,
+      2413,
+      315,
+      259
+     ],
+     [
+      1610,
+      228,
+      2401,
+      327,
+      257
+     ],
+     [
+      1755,
+      245,
+      2297,
+      362,
+      267
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "hjorthmobility": 0.2438,
+      "higuchi": 0.0975,
+      "approxen": 0.1628,
+      "theta_rms": 0.0045,
+      "alpha_rms": 0.0013,
+      "theta_std": 0.0078,
+      "permen": 0.0469,
+      "petrosian": 0.1333,
+      "alpha_std": 0.0028,
+      "dfa": 0.1048,
+      "spectral_welch": 0.0806,
+      "alpha_n25": 0.0012,
+      "theta_n5": 0.016,
+      "alpha_n5": 0.0071,
+      "alpha_n75": 0.0009,
+      "theta_n75": 0.0014,
+      "theta_n25": 0.0022,
+      "hjorthcomplexity": 0.0321,
+      "beta_rms": 0.0007,
+      "beta_n75": 0.0003,
+      "beta_std": 0.0017,
+      "beta_n25": 0.0003,
+      "delta_rms": 0.002,
+      "katz": 0.048
+     },
+     {
+      "hjorthmobility": 0.1986,
+      "approxen": 0.0317,
+      "higuchi": 0.2151,
+      "theta_rms": 0.0058,
+      "alpha_rms": 0.0018,
+      "theta_std": 0.0091,
+      "permen": 0.0758,
+      "alpha_std": 0.0029,
+      "petrosian": 0.1209,
+      "dfa": 0.1136,
+      "spectral_welch": 0.0836,
+      "alpha_n25": 0.0011,
+      "theta_n5": 0.0143,
+      "alpha_n75": 0.0009,
+      "alpha_n5": 0.0053,
+      "theta_n25": 0.0019,
+      "hjorthcomplexity": 0.0582,
+      "katz": 0.0529,
+      "theta_n75": 0.0018,
+      "beta_rms": 0.0011,
+      "delta_rms": 0.0015,
+      "beta_n25": 0.0005,
+      "beta_n75": 0.0004,
+      "beta_std": 0.001
+     },
+     {
+      "hjorthmobility": 0.2355,
+      "higuchi": 0.1027,
+      "approxen": 0.1516,
+      "theta_rms": 0.0049,
+      "alpha_rms": 0.0014,
+      "theta_std": 0.0074,
+      "alpha_std": 0.0028,
+      "permen": 0.1152,
+      "petrosian": 0.0701,
+      "dfa": 0.0842,
+      "alpha_n25": 0.0011,
+      "spectral_welch": 0.1097,
+      "alpha_n5": 0.0051,
+      "theta_n5": 0.0154,
+      "alpha_n75": 0.0012,
+      "theta_n75": 0.0018,
+      "theta_n25": 0.0019,
+      "hjorthcomplexity": 0.0408,
+      "beta_n25": 0.0006,
+      "beta_rms": 0.0006,
+      "beta_n75": 0.0004,
+      "beta_std": 0.0014,
+      "delta_rms": 0.0029,
+      "katz": 0.0414
+     },
+     {
+      "sampen": 0.1822,
+      "theta_rms": 0.0055,
+      "higuchi": 0.2675,
+      "hjorthmobility": 0.0573,
+      "alpha_rms": 0.0016,
+      "theta_std": 0.0078,
+      "alpha_std": 0.0029,
+      "permen": 0.1176,
+      "dfa": 0.0763,
+      "petrosian": 0.0894,
+      "spectral_welch": 0.0896,
+      "alpha_n25": 0.001,
+      "theta_n5": 0.0123,
+      "alpha_n75": 0.0007,
+      "theta_n75": 0.0017,
+      "hjorthcomplexity": 0.0636,
+      "theta_n25": 0.0032,
+      "beta_n25": 0.0003,
+      "beta_rms": 0.0007,
+      "delta_rms": 0.0023,
+      "katz": 0.0141,
+      "beta_std": 0.0019,
+      "beta_n75": 0.0005,
+      "theta_var": 0.0
+     },
+     {
+      "hjorthmobility": 0.2308,
+      "higuchi": 0.1193,
+      "approxen": 0.1811,
+      "theta_rms": 0.0053,
+      "alpha_rms": 0.0014,
+      "theta_std": 0.0071,
+      "alpha_std": 0.0028,
+      "petrosian": 0.1373,
+      "dfa": 0.0791,
+      "spectral_welch": 0.1014,
+      "theta_n5": 0.0144,
+      "alpha_n5": 0.0056,
+      "alpha_n75": 0.0011,
+      "alpha_n25": 0.0013,
+      "theta_n25": 0.0025,
+      "katz": 0.0212,
+      "hjorthcomplexity": 0.0503,
+      "theta_n75": 0.002,
+      "beta_rms": 0.0005,
+      "beta_n25": 0.0003,
+      "beta_n75": 0.0004,
+      "delta_rms": 0.0025,
+      "beta_std": 0.0013,
+      "beta_zerocrossing": 0.031
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     5.4,
+     5.2,
+     5.2,
+     5.4,
+     5.1
+    ]
+   },
+   "rf_hw_cw": {
+    "accuracy": [
+     0.5377,
+     0.0076
+    ],
+    "balanced_accuracy": [
+     0.5607,
+     0.0036
+    ],
+    "macro_f1": [
+     0.4783,
+     0.006
+    ],
+    "kappa": [
+     0.3802,
+     0.007
+    ],
+    "precision": [
+     [
+      0.565,
+      0.232,
+      0.8518,
+      0.3237,
+      0.3464
+     ],
+     [
+      0.0192,
+      0.0045,
+      0.0084,
+      0.0102,
+      0.0185
+     ]
+    ],
+    "recall": [
+     [
+      0.7565,
+      0.2554,
+      0.4957,
+      0.7504,
+      0.5456
+     ],
+     [
+      0.0161,
+      0.0156,
+      0.0137,
+      0.0193,
+      0.0196
+     ]
+    ],
+    "f1": [
+     [
+      0.6467,
+      0.2429,
+      0.6266,
+      0.452,
+      0.4232
+     ],
+     [
+      0.015,
+      0.0068,
+      0.0097,
+      0.0079,
+      0.0102
+     ]
+    ],
+    "auc": [
+     [
+      0.9015,
+      0.7374,
+      0.8138,
+      0.8892,
+      0.8002
+     ],
+     [
+      0.005,
+      0.0064,
+      0.0047,
+      0.0053,
+      0.0058
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.7565,
+      0.1099,
+      0.0519,
+      0.0191,
+      0.0626
+     ],
+     [
+      0.2485,
+      0.2554,
+      0.1325,
+      0.0337,
+      0.3299
+     ],
+     [
+      0.1005,
+      0.0757,
+      0.4957,
+      0.1529,
+      0.1752
+     ],
+     [
+      0.0688,
+      0.0268,
+      0.1053,
+      0.7504,
+      0.0487
+     ],
+     [
+      0.115,
+      0.1724,
+      0.1344,
+      0.0325,
+      0.5456
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0161,
+      0.0085,
+      0.0027,
+      0.0012,
+      0.0091
+     ],
+     [
+      0.0185,
+      0.0156,
+      0.0123,
+      0.0019,
+      0.0316
+     ],
+     [
+      0.0095,
+      0.0068,
+      0.0137,
+      0.0109,
+      0.0217
+     ],
+     [
+      0.0055,
+      0.0032,
+      0.0108,
+      0.0193,
+      0.0112
+     ],
+     [
+      0.0083,
+      0.0217,
+      0.0207,
+      0.0039,
+      0.0196
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.5306,
+      0.5444
+     ],
+     "balanced_accuracy": [
+      0.5543,
+      0.5665
+     ],
+     "macro_f1": [
+      0.4718,
+      0.4842
+     ],
+     "kappa": [
+      0.3718,
+      0.3882
+     ],
+     "f1_per_class": [
+      [
+       0.6348,
+       0.658
+      ],
+      [
+       0.2374,
+       0.2482
+      ],
+      [
+       0.6184,
+       0.6337
+      ],
+      [
+       0.4377,
+       0.4657
+      ],
+      [
+       0.4135,
+       0.432
+      ]
+     ]
+    },
+    "leaf_classes_per_fold": [
+     [
+      1687,
+      780,
+      772,
+      1249,
+      475
+     ],
+     [
+      1500,
+      784,
+      889,
+      1232,
+      442
+     ],
+     [
+      1686,
+      774,
+      774,
+      1224,
+      441
+     ],
+     [
+      1613,
+      807,
+      843,
+      1171,
+      436
+     ],
+     [
+      1803,
+      793,
+      705,
+      1154,
+      452
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "hjorthmobility": 0.2221,
+      "higuchi": 0.1315,
+      "approxen": 0.1669,
+      "theta_rms": 0.0054,
+      "alpha_rms": 0.0015,
+      "theta_std": 0.0076,
+      "permen": 0.0612,
+      "petrosian": 0.1066,
+      "alpha_std": 0.0033,
+      "dfa": 0.1249,
+      "spectral_welch": 0.0632,
+      "alpha_n25": 0.0011,
+      "theta_n5": 0.0159,
+      "alpha_n5": 0.0061,
+      "alpha_n75": 0.0016,
+      "theta_n75": 0.002,
+      "theta_n25": 0.0031,
+      "hjorthcomplexity": 0.0342,
+      "beta_rms": 0.0006,
+      "beta_n75": 0.0005,
+      "beta_std": 0.0012,
+      "beta_n25": 0.0005,
+      "delta_rms": 0.0024,
+      "katz": 0.0365
+     },
+     {
+      "hjorthmobility": 0.2317,
+      "approxen": 0.0336,
+      "higuchi": 0.2282,
+      "theta_rms": 0.0062,
+      "alpha_rms": 0.0015,
+      "theta_std": 0.0084,
+      "permen": 0.0699,
+      "alpha_std": 0.0032,
+      "petrosian": 0.0713,
+      "dfa": 0.1266,
+      "spectral_welch": 0.0613,
+      "alpha_n25": 0.0012,
+      "theta_n5": 0.0169,
+      "alpha_n75": 0.0012,
+      "alpha_n5": 0.0068,
+      "theta_n25": 0.0026,
+      "hjorthcomplexity": 0.0805,
+      "katz": 0.0416,
+      "theta_n75": 0.0017,
+      "beta_rms": 0.0009,
+      "delta_rms": 0.0022,
+      "beta_n25": 0.0005,
+      "beta_n75": 0.0006,
+      "beta_std": 0.0013
+     },
+     {
+      "hjorthmobility": 0.2564,
+      "higuchi": 0.1083,
+      "approxen": 0.1727,
+      "theta_rms": 0.0049,
+      "alpha_rms": 0.0013,
+      "theta_std": 0.0081,
+      "alpha_std": 0.0026,
+      "permen": 0.1198,
+      "petrosian": 0.0675,
+      "dfa": 0.0638,
+      "alpha_n25": 0.0015,
+      "spectral_welch": 0.0772,
+      "alpha_n5": 0.0051,
+      "theta_n5": 0.0207,
+      "alpha_n75": 0.0011,
+      "theta_n75": 0.0033,
+      "theta_n25": 0.0022,
+      "hjorthcomplexity": 0.0286,
+      "beta_n25": 0.0005,
+      "beta_rms": 0.0006,
+      "beta_n75": 0.0005,
+      "beta_std": 0.0017,
+      "delta_rms": 0.002,
+      "katz": 0.0497
+     },
+     {
+      "sampen": 0.1819,
+      "theta_rms": 0.006,
+      "higuchi": 0.2144,
+      "hjorthmobility": 0.1394,
+      "alpha_rms": 0.0013,
+      "theta_std": 0.007,
+      "alpha_std": 0.0034,
+      "permen": 0.1478,
+      "dfa": 0.0716,
+      "petrosian": 0.0728,
+      "spectral_welch": 0.0539,
+      "alpha_n25": 0.001,
+      "theta_n5": 0.0157,
+      "alpha_n75": 0.0012,
+      "theta_n75": 0.0034,
+      "hjorthcomplexity": 0.0614,
+      "theta_n25": 0.0031,
+      "beta_n25": 0.0004,
+      "beta_rms": 0.001,
+      "delta_rms": 0.0022,
+      "katz": 0.0093,
+      "beta_std": 0.0013,
+      "beta_n75": 0.0004,
+      "theta_var": 0.0
+     },
+     {
+      "hjorthmobility": 0.2644,
+      "higuchi": 0.0989,
+      "approxen": 0.1761,
+      "theta_rms": 0.005,
+      "alpha_rms": 0.0015,
+      "theta_std": 0.0067,
+      "alpha_std": 0.0023,
+      "petrosian": 0.1519,
+      "dfa": 0.0901,
+      "spectral_welch": 0.0892,
+      "theta_n5": 0.016,
+      "alpha_n5": 0.0053,
+      "alpha_n75": 0.0013,
+      "alpha_n25": 0.0013,
+      "theta_n25": 0.0035,
+      "katz": 0.0136,
+      "hjorthcomplexity": 0.039,
+      "theta_n75": 0.0025,
+      "beta_rms": 0.001,
+      "beta_n25": 0.0005,
+      "beta_n75": 0.0006,
+      "delta_rms": 0.0028,
+      "beta_std": 0.0014,
+      "beta_zerocrossing": 0.0253
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     5.1,
+     4.9,
+     5.2,
+     4.9,
+     4.7
+    ]
+   },
+   "dt": {
+    "accuracy": [
+     0.6636,
+     0.0032
+    ],
+    "balanced_accuracy": [
+     0.5008,
+     0.0036
+    ],
+    "macro_f1": [
+     0.5131,
+     0.0013
+    ],
+    "kappa": [
+     0.4555,
+     0.0044
+    ],
+    "precision": [
+     [
+      0.6329,
+      0.2473,
+      0.7367,
+      0.6125,
+      0.5101
+     ],
+     [
+      0.0192,
+      0.0067,
+      0.003,
+      0.0161,
+      0.0168
+     ]
+    ],
+    "recall": [
+     [
+      0.6831,
+      0.1043,
+      0.8369,
+      0.4033,
+      0.4765
+     ],
+     [
+      0.0164,
+      0.0104,
+      0.0067,
+      0.0223,
+      0.0149
+     ]
+    ],
+    "f1": [
+     [
+      0.6569,
+      0.1465,
+      0.7836,
+      0.486,
+      0.4925
+     ],
+     [
+      0.0132,
+      0.011,
+      0.0029,
+      0.0184,
+      0.0102
+     ]
+    ],
+    "auc": [
+     [
+      0.8927,
+      0.7133,
+      0.8296,
+      0.873,
+      0.82
+     ],
+     [
+      0.005,
+      0.0047,
+      0.0038,
+      0.0067,
+      0.0051
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.6831,
+      0.0467,
+      0.2169,
+      0.0042,
+      0.0491
+     ],
+     [
+      0.1863,
+      0.1043,
+      0.4526,
+      0.0077,
+      0.2492
+     ],
+     [
+      0.0621,
+      0.0241,
+      0.8369,
+      0.024,
+      0.0528
+     ],
+     [
+      0.0445,
+      0.0101,
+      0.5297,
+      0.4033,
+      0.0124
+     ],
+     [
+      0.0915,
+      0.0745,
+      0.3518,
+      0.0057,
+      0.4765
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0164,
+      0.0033,
+      0.0086,
+      0.0004,
+      0.0066
+     ],
+     [
+      0.0119,
+      0.0104,
+      0.0064,
+      0.0009,
+      0.0152
+     ],
+     [
+      0.0073,
+      0.0018,
+      0.0067,
+      0.0018,
+      0.0058
+     ],
+     [
+      0.0049,
+      0.0008,
+      0.0216,
+      0.0223,
+      0.0021
+     ],
+     [
+      0.0053,
+      0.0087,
+      0.0094,
+      0.0009,
+      0.0149
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6583,
+      0.6687
+     ],
+     "balanced_accuracy": [
+      0.4954,
+      0.5061
+     ],
+     "macro_f1": [
+      0.5073,
+      0.5186
+     ],
+     "kappa": [
+      0.4471,
+      0.4636
+     ],
+     "f1_per_class": [
+      [
+       0.646,
+       0.6676
+      ],
+      [
+       0.1429,
+       0.1504
+      ],
+      [
+       0.7798,
+       0.7879
+      ],
+      [
+       0.4683,
+       0.5019
+      ],
+      [
+       0.4828,
+       0.5018
+      ]
+     ]
+    },
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     41.2,
+     41.6,
+     40.6,
+     40.4,
+     39.4
+    ]
+   },
+   "lr": {
+    "accuracy": [
+     0.6507,
+     0.0061
+    ],
+    "balanced_accuracy": [
+     0.4323,
+     0.0033
+    ],
+    "macro_f1": [
+     0.4444,
+     0.0027
+    ],
+    "kappa": [
+     0.392,
+     0.0094
+    ],
+    "precision": [
+     [
+      0.6299,
+      0.2084,
+      0.6752,
+      0.6865,
+      0.4973
+     ],
+     [
+      0.0263,
+      0.0144,
+      0.0027,
+      0.0103,
+      0.0295
+     ]
+    ],
+    "recall": [
+     [
+      0.6338,
+      0.0046,
+      0.8965,
+      0.3032,
+      0.3235
+     ],
+     [
+      0.0251,
+      0.0015,
+      0.0083,
+      0.0225,
+      0.0165
+     ]
+    ],
+    "f1": [
+     [
+      0.6313,
+      0.009,
+      0.7703,
+      0.4202,
+      0.3913
+     ],
+     [
+      0.0169,
+      0.0028,
+      0.0042,
+      0.0227,
+      0.0103
+     ]
+    ],
+    "auc": [
+     [
+      0.8889,
+      0.7241,
+      0.8178,
+      0.8856,
+      0.8209
+     ],
+     [
+      0.0066,
+      0.0075,
+      0.0059,
+      0.0046,
+      0.0074
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.6338,
+      0.0028,
+      0.3014,
+      0.0049,
+      0.057
+     ],
+     [
+      0.1759,
+      0.0046,
+      0.626,
+      0.0059,
+      0.1876
+     ],
+     [
+      0.0609,
+      0.0017,
+      0.8965,
+      0.0115,
+      0.0294
+     ],
+     [
+      0.0487,
+      0.0019,
+      0.6356,
+      0.3032,
+      0.0106
+     ],
+     [
+      0.0736,
+      0.0019,
+      0.5965,
+      0.0044,
+      0.3235
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0251,
+      0.0015,
+      0.0171,
+      0.0006,
+      0.0093
+     ],
+     [
+      0.0226,
+      0.0015,
+      0.0055,
+      0.001,
+      0.0289
+     ],
+     [
+      0.0087,
+      0.0005,
+      0.0083,
+      0.001,
+      0.0053
+     ],
+     [
+      0.0061,
+      0.0006,
+      0.0264,
+      0.0225,
+      0.0021
+     ],
+     [
+      0.0096,
+      0.0007,
+      0.0079,
+      0.0013,
+      0.0165
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6456,
+      0.656
+     ],
+     "balanced_accuracy": [
+      0.4272,
+      0.4378
+     ],
+     "macro_f1": [
+      0.4389,
+      0.4504
+     ],
+     "kappa": [
+      0.3835,
+      0.4003
+     ],
+     "f1_per_class": [
+      [
+       0.6195,
+       0.6425
+      ],
+      [
+       0.0076,
+       0.0107
+      ],
+      [
+       0.7664,
+       0.7745
+      ],
+      [
+       0.4008,
+       0.4412
+      ],
+      [
+       0.3768,
+       0.4051
+      ]
+     ]
+    },
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     4.4,
+     4.2,
+     4.4,
+     3.6,
+     4.6
+    ]
+   },
+   "svm_lin": {
+    "accuracy": [
+     0.6123,
+     0.0034
+    ],
+    "balanced_accuracy": [
+     0.3342,
+     0.0033
+    ],
+    "macro_f1": [
+     0.321,
+     0.0032
+    ],
+    "kappa": [
+     0.2764,
+     0.0054
+    ],
+    "precision": [
+     [
+      0.617,
+      0.1496,
+      0.6183,
+      0.6329,
+      0.3707
+     ],
+     [
+      0.0254,
+      0.0342,
+      0.0029,
+      0.0469,
+      0.0253
+     ]
+    ],
+    "recall": [
+     [
+      0.5939,
+      0.0002,
+      0.9285,
+      0.0876,
+      0.0608
+     ],
+     [
+      0.0284,
+      0.0001,
+      0.0095,
+      0.0128,
+      0.011
+     ]
+    ],
+    "f1": [
+     [
+      0.6046,
+      0.0004,
+      0.7423,
+      0.1538,
+      0.104
+     ],
+     [
+      0.0164,
+      0.0001,
+      0.0016,
+      0.021,
+      0.0158
+     ]
+    ],
+    "auc": [
+     [
+      0.8878,
+      0.7077,
+      0.7724,
+      0.8831,
+      0.8038
+     ],
+     [
+      0.0073,
+      0.0075,
+      0.004,
+      0.0034,
+      0.008
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.5939,
+      0.0002,
+      0.3808,
+      0.003,
+      0.0222
+     ],
+     [
+      0.1768,
+      0.0002,
+      0.7658,
+      0.003,
+      0.0543
+     ],
+     [
+      0.059,
+      0.0001,
+      0.9285,
+      0.0035,
+      0.0089
+     ],
+     [
+      0.0508,
+      0.0001,
+      0.8561,
+      0.0876,
+      0.0054
+     ],
+     [
+      0.0752,
+      0.0001,
+      0.8617,
+      0.0022,
+      0.0608
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0284,
+      0.0001,
+      0.0248,
+      0.0005,
+      0.0065
+     ],
+     [
+      0.0246,
+      0.0001,
+      0.0176,
+      0.0007,
+      0.0146
+     ],
+     [
+      0.0089,
+      0.0,
+      0.0095,
+      0.0004,
+      0.0021
+     ],
+     [
+      0.0058,
+      0.0,
+      0.0175,
+      0.0128,
+      0.0013
+     ],
+     [
+      0.0099,
+      0.0001,
+      0.0157,
+      0.0006,
+      0.011
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6077,
+      0.617
+     ],
+     "balanced_accuracy": [
+      0.3303,
+      0.3379
+     ],
+     "macro_f1": [
+      0.3161,
+      0.3263
+     ],
+     "kappa": [
+      0.2678,
+      0.2848
+     ],
+     "f1_per_class": [
+      [
+       0.5918,
+       0.6164
+      ],
+      [
+       0.0003,
+       0.0005
+      ],
+      [
+       0.7387,
+       0.7461
+      ],
+      [
+       0.1343,
+       0.1735
+      ],
+      [
+       0.0949,
+       0.1143
+      ]
+     ]
+    },
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     5.3,
+     5.3,
+     6.8,
+     5.4,
+     5.1
+    ]
+   },
+   "knn": {
+    "accuracy": [
+     0.6769,
+     0.0031
+    ],
+    "balanced_accuracy": [
+     0.5036,
+     0.0042
+    ],
+    "macro_f1": [
+     0.5191,
+     0.0029
+    ],
+    "kappa": [
+     0.4691,
+     0.0046
+    ],
+    "precision": [
+     [
+      0.6406,
+      0.2849,
+      0.7339,
+      0.6562,
+      0.5379
+     ],
+     [
+      0.0187,
+      0.0073,
+      0.0033,
+      0.0163,
+      0.0227
+     ]
+    ],
+    "recall": [
+     [
+      0.7083,
+      0.0919,
+      0.863,
+      0.408,
+      0.4468
+     ],
+     [
+      0.0191,
+      0.0039,
+      0.0073,
+      0.0235,
+      0.0136
+     ]
+    ],
+    "f1": [
+     [
+      0.6726,
+      0.1389,
+      0.7932,
+      0.5028,
+      0.4878
+     ],
+     [
+      0.013,
+      0.005,
+      0.0029,
+      0.0194,
+      0.0091
+     ]
+    ],
+    "auc": [
+     [
+      0.9037,
+      0.7206,
+      0.8464,
+      0.8899,
+      0.8331
+     ],
+     [
+      0.0055,
+      0.0057,
+      0.0028,
+      0.0058,
+      0.0061
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.7083,
+      0.0332,
+      0.216,
+      0.004,
+      0.0385
+     ],
+     [
+      0.1981,
+      0.0919,
+      0.477,
+      0.0065,
+      0.2265
+     ],
+     [
+      0.0596,
+      0.015,
+      0.863,
+      0.0199,
+      0.0424
+     ],
+     [
+      0.0466,
+      0.0056,
+      0.5319,
+      0.408,
+      0.0078
+     ],
+     [
+      0.0932,
+      0.0658,
+      0.389,
+      0.0051,
+      0.4468
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0191,
+      0.0037,
+      0.0109,
+      0.0004,
+      0.0054
+     ],
+     [
+      0.0173,
+      0.0039,
+      0.0071,
+      0.0009,
+      0.0191
+     ],
+     [
+      0.0071,
+      0.0014,
+      0.0073,
+      0.0016,
+      0.0071
+     ],
+     [
+      0.0053,
+      0.0008,
+      0.0245,
+      0.0235,
+      0.0017
+     ],
+     [
+      0.0058,
+      0.0057,
+      0.0113,
+      0.0009,
+      0.0136
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6723,
+      0.6818
+     ],
+     "balanced_accuracy": [
+      0.4982,
+      0.5094
+     ],
+     "macro_f1": [
+      0.5135,
+      0.525
+     ],
+     "kappa": [
+      0.4613,
+      0.4774
+     ],
+     "f1_per_class": [
+      [
+       0.6616,
+       0.6836
+      ],
+      [
+       0.1349,
+       0.1436
+      ],
+      [
+       0.7895,
+       0.7972
+      ],
+      [
+       0.4842,
+       0.5206
+      ],
+      [
+       0.4779,
+       0.4986
+      ]
+     ]
+    },
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     27.9,
+     29.7,
+     31.2,
+     31.6,
+     32.4
+    ]
+   },
+   "xgb": {
+    "accuracy": [
+     0.7002,
+     0.0027
+    ],
+    "balanced_accuracy": [
+     0.5319,
+     0.0037
+    ],
+    "macro_f1": [
+     0.5428,
+     0.0019
+    ],
+    "kappa": [
+     0.5082,
+     0.0031
+    ],
+    "precision": [
+     [
+      0.6713,
+      0.3404,
+      0.7478,
+      0.6795,
+      0.573
+     ],
+     [
+      0.022,
+      0.0192,
+      0.0031,
+      0.0173,
+      0.0234
+     ]
+    ],
+    "recall": [
+     [
+      0.7492,
+      0.0725,
+      0.875,
+      0.4424,
+      0.5203
+     ],
+     [
+      0.0162,
+      0.0044,
+      0.0077,
+      0.0242,
+      0.0123
+     ]
+    ],
+    "f1": [
+     [
+      0.7079,
+      0.1194,
+      0.8064,
+      0.5355,
+      0.545
+     ],
+     [
+      0.0139,
+      0.0057,
+      0.0022,
+      0.0193,
+      0.0099
+     ]
+    ],
+    "auc": [
+     [
+      0.9293,
+      0.7735,
+      0.8698,
+      0.9273,
+      0.8682
+     ],
+     [
+      0.0046,
+      0.004,
+      0.0031,
+      0.0043,
+      0.0051
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.7492,
+      0.0223,
+      0.1915,
+      0.003,
+      0.0339
+     ],
+     [
+      0.1842,
+      0.0725,
+      0.492,
+      0.0056,
+      0.2457
+     ],
+     [
+      0.0551,
+      0.0088,
+      0.875,
+      0.0199,
+      0.0412
+     ],
+     [
+      0.0409,
+      0.0029,
+      0.5053,
+      0.4424,
+      0.0085
+     ],
+     [
+      0.0859,
+      0.0397,
+      0.3497,
+      0.0044,
+      0.5203
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0162,
+      0.0024,
+      0.0091,
+      0.0005,
+      0.0055
+     ],
+     [
+      0.0158,
+      0.0044,
+      0.007,
+      0.0013,
+      0.0211
+     ],
+     [
+      0.0076,
+      0.0017,
+      0.0077,
+      0.0016,
+      0.0062
+     ],
+     [
+      0.0048,
+      0.0002,
+      0.0239,
+      0.0242,
+      0.0024
+     ],
+     [
+      0.0076,
+      0.005,
+      0.0152,
+      0.0011,
+      0.0123
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6951,
+      0.7054
+     ],
+     "balanced_accuracy": [
+      0.5262,
+      0.5379
+     ],
+     "macro_f1": [
+      0.5371,
+      0.5491
+     ],
+     "kappa": [
+      0.4996,
+      0.5165
+     ],
+     "f1_per_class": [
+      [
+       0.6973,
+       0.7175
+      ],
+      [
+       0.115,
+       0.1245
+      ],
+      [
+       0.8024,
+       0.8103
+      ],
+      [
+       0.5172,
+       0.5525
+      ],
+      [
+       0.5344,
+       0.5543
+      ]
+     ]
+    },
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     23.0,
+     23.0,
+     25.3,
+     24.6,
+     26.8
+    ]
+   },
+   "lgbm": {
+    "accuracy": [
+     0.6999,
+     0.0027
+    ],
+    "balanced_accuracy": [
+     0.532,
+     0.0039
+    ],
+    "macro_f1": [
+     0.5434,
+     0.0021
+    ],
+    "kappa": [
+     0.508,
+     0.0032
+    ],
+    "precision": [
+     [
+      0.6736,
+      0.3349,
+      0.748,
+      0.6743,
+      0.5728
+     ],
+     [
+      0.0206,
+      0.0198,
+      0.0033,
+      0.0154,
+      0.0234
+     ]
+    ],
+    "recall": [
+     [
+      0.747,
+      0.0765,
+      0.8742,
+      0.4414,
+      0.5208
+     ],
+     [
+      0.017,
+      0.0049,
+      0.0075,
+      0.0245,
+      0.0133
+     ]
+    ],
+    "f1": [
+     [
+      0.7082,
+      0.1244,
+      0.8062,
+      0.5332,
+      0.5452
+     ],
+     [
+      0.0135,
+      0.0062,
+      0.0021,
+      0.0196,
+      0.0099
+     ]
+    ],
+    "auc": [
+     [
+      0.9291,
+      0.7725,
+      0.8696,
+      0.9259,
+      0.8679
+     ],
+     [
+      0.0044,
+      0.0039,
+      0.003,
+      0.0043,
+      0.005
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.747,
+      0.0242,
+      0.1915,
+      0.0034,
+      0.0339
+     ],
+     [
+      0.1815,
+      0.0765,
+      0.4911,
+      0.0059,
+      0.2449
+     ],
+     [
+      0.0545,
+      0.0096,
+      0.8742,
+      0.0202,
+      0.0415
+     ],
+     [
+      0.0402,
+      0.0032,
+      0.5067,
+      0.4414,
+      0.0086
+     ],
+     [
+      0.0847,
+      0.0427,
+      0.3471,
+      0.0047,
+      0.5208
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.017,
+      0.0028,
+      0.0098,
+      0.0004,
+      0.0054
+     ],
+     [
+      0.0156,
+      0.0049,
+      0.0084,
+      0.0011,
+      0.0221
+     ],
+     [
+      0.007,
+      0.002,
+      0.0075,
+      0.0014,
+      0.0062
+     ],
+     [
+      0.0047,
+      0.0003,
+      0.0248,
+      0.0245,
+      0.0023
+     ],
+     [
+      0.0074,
+      0.005,
+      0.0161,
+      0.0009,
+      0.0133
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6946,
+      0.7046
+     ],
+     "balanced_accuracy": [
+      0.5263,
+      0.5376
+     ],
+     "macro_f1": [
+      0.5375,
+      0.5492
+     ],
+     "kappa": [
+      0.4994,
+      0.516
+     ],
+     "f1_per_class": [
+      [
+       0.6984,
+       0.7181
+      ],
+      [
+       0.12,
+       0.1293
+      ],
+      [
+       0.8022,
+       0.8099
+      ],
+      [
+       0.5155,
+       0.55
+      ],
+      [
+       0.535,
+       0.555
+      ]
+     ]
+    },
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     30.8,
+     36.2,
+     31.9,
+     31.3,
+     33.0
+    ]
+   },
+   "dt_cw": {
+    "accuracy": [
+     0.5562,
+     0.003
+    ],
+    "balanced_accuracy": [
+     0.5657,
+     0.0035
+    ],
+    "macro_f1": [
+     0.4978,
+     0.0027
+    ],
+    "kappa": [
+     0.3997,
+     0.0035
+    ],
+    "precision": [
+     [
+      0.6203,
+      0.1941,
+      0.8644,
+      0.3252,
+      0.4281
+     ],
+     [
+      0.0192,
+      0.0028,
+      0.0045,
+      0.0062,
+      0.0119
+     ]
+    ],
+    "recall": [
+     [
+      0.6805,
+      0.3407,
+      0.5425,
+      0.7246,
+      0.5403
+     ],
+     [
+      0.0183,
+      0.0101,
+      0.0039,
+      0.0129,
+      0.0129
+     ]
+    ],
+    "f1": [
+     [
+      0.6488,
+      0.2473,
+      0.6666,
+      0.4489,
+      0.4775
+     ],
+     [
+      0.0133,
+      0.0038,
+      0.0022,
+      0.0072,
+      0.0076
+     ]
+    ],
+    "auc": [
+     [
+      0.8898,
+      0.6893,
+      0.8304,
+      0.8566,
+      0.8119
+     ],
+     [
+      0.0052,
+      0.0044,
+      0.0034,
+      0.0067,
+      0.0035
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.6805,
+      0.1647,
+      0.0557,
+      0.0366,
+      0.0625
+     ],
+     [
+      0.1745,
+      0.3407,
+      0.1415,
+      0.0547,
+      0.2887
+     ],
+     [
+      0.0728,
+      0.1438,
+      0.5425,
+      0.1347,
+      0.1062
+     ],
+     [
+      0.0488,
+      0.0592,
+      0.1386,
+      0.7246,
+      0.0289
+     ],
+     [
+      0.0813,
+      0.2369,
+      0.1036,
+      0.0379,
+      0.5403
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0183,
+      0.0104,
+      0.0031,
+      0.0012,
+      0.0059
+     ],
+     [
+      0.0135,
+      0.0101,
+      0.0062,
+      0.0028,
+      0.0177
+     ],
+     [
+      0.0077,
+      0.0068,
+      0.0039,
+      0.0043,
+      0.0069
+     ],
+     [
+      0.0049,
+      0.0046,
+      0.0104,
+      0.0129,
+      0.0036
+     ],
+     [
+      0.0059,
+      0.0107,
+      0.0065,
+      0.0039,
+      0.0129
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.5503,
+      0.5619
+     ],
+     "balanced_accuracy": [
+      0.56,
+      0.571
+     ],
+     "macro_f1": [
+      0.4924,
+      0.503
+     ],
+     "kappa": [
+      0.3927,
+      0.4069
+     ],
+     "f1_per_class": [
+      [
+       0.6385,
+       0.6588
+      ],
+      [
+       0.2429,
+       0.2517
+      ],
+      [
+       0.6601,
+       0.6734
+      ],
+      [
+       0.435,
+       0.4613
+      ],
+      [
+       0.4684,
+       0.4867
+      ]
+     ]
+    },
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     45.8,
+     45.6,
+     45.6,
+     45.2,
+     44.4
+    ]
+   },
+   "lr_cw": {
+    "accuracy": [
+     0.5628,
+     0.0084
+    ],
+    "balanced_accuracy": [
+     0.5754,
+     0.0053
+    ],
+    "macro_f1": [
+     0.498,
+     0.007
+    ],
+    "kappa": [
+     0.4067,
+     0.0097
+    ],
+    "precision": [
+     [
+      0.5883,
+      0.2105,
+      0.8593,
+      0.3395,
+      0.4029
+     ],
+     [
+      0.0243,
+      0.0065,
+      0.0064,
+      0.0079,
+      0.0218
+     ]
+    ],
+    "recall": [
+     [
+      0.7076,
+      0.2474,
+      0.5384,
+      0.7582,
+      0.6253
+     ],
+     [
+      0.0252,
+      0.0156,
+      0.0093,
+      0.0113,
+      0.0149
+     ]
+    ],
+    "f1": [
+     [
+      0.642,
+      0.2273,
+      0.662,
+      0.4689,
+      0.4896
+     ],
+     [
+      0.0154,
+      0.009,
+      0.0086,
+      0.006,
+      0.0137
+     ]
+    ],
+    "auc": [
+     [
+      0.8878,
+      0.7205,
+      0.8152,
+      0.8874,
+      0.8147
+     ],
+     [
+      0.0071,
+      0.0063,
+      0.0058,
+      0.0051,
+      0.0075
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.7076,
+      0.1192,
+      0.0629,
+      0.0314,
+      0.0789
+     ],
+     [
+      0.2006,
+      0.2474,
+      0.1513,
+      0.0448,
+      0.3559
+     ],
+     [
+      0.0903,
+      0.0935,
+      0.5384,
+      0.1366,
+      0.1411
+     ],
+     [
+      0.0557,
+      0.0436,
+      0.1124,
+      0.7582,
+      0.03
+     ],
+     [
+      0.089,
+      0.1425,
+      0.1109,
+      0.0323,
+      0.6253
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0252,
+      0.011,
+      0.0049,
+      0.0026,
+      0.0119
+     ],
+     [
+      0.0234,
+      0.0156,
+      0.006,
+      0.004,
+      0.0334
+     ],
+     [
+      0.011,
+      0.007,
+      0.0093,
+      0.0071,
+      0.0168
+     ],
+     [
+      0.0057,
+      0.0057,
+      0.011,
+      0.0113,
+      0.0042
+     ],
+     [
+      0.0109,
+      0.0155,
+      0.0072,
+      0.0027,
+      0.0149
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.5556,
+      0.5703
+     ],
+     "balanced_accuracy": [
+      0.5696,
+      0.5819
+     ],
+     "macro_f1": [
+      0.4916,
+      0.5041
+     ],
+     "kappa": [
+      0.3985,
+      0.4155
+     ],
+     "f1_per_class": [
+      [
+       0.6295,
+       0.6536
+      ],
+      [
+       0.221,
+       0.2335
+      ],
+      [
+       0.6538,
+       0.6704
+      ],
+      [
+       0.4551,
+       0.4818
+      ],
+      [
+       0.4789,
+       0.4998
+      ]
+     ]
+    },
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     4.6,
+     4.5,
+     4.8,
+     4.4,
+     4.5
+    ]
+   },
+   "svm_lin_cw": {
+    "accuracy": [
+     0.6316,
+     0.006
+    ],
+    "balanced_accuracy": [
+     0.5207,
+     0.0054
+    ],
+    "macro_f1": [
+     0.4805,
+     0.0057
+    ],
+    "kappa": [
+     0.4384,
+     0.0094
+    ],
+    "precision": [
+     [
+      0.5559,
+      0.2013,
+      0.7719,
+      0.436,
+      0.4265
+     ],
+     [
+      0.0205,
+      0.008,
+      0.0074,
+      0.0138,
+      0.0218
+     ]
+    ],
+    "recall": [
+     [
+      0.7506,
+      0.0271,
+      0.7415,
+      0.5625,
+      0.5216
+     ],
+     [
+      0.0201,
+      0.0034,
+      0.0042,
+      0.0207,
+      0.0142
+     ]
+    ],
+    "f1": [
+     [
+      0.6384,
+      0.0477,
+      0.7564,
+      0.491,
+      0.4691
+     ],
+     [
+      0.0131,
+      0.0053,
+      0.0049,
+      0.0101,
+      0.017
+     ]
+    ],
+    "auc": [
+     [
+      0.8884,
+      0.7072,
+      0.7755,
+      0.8884,
+      0.803
+     ],
+     [
+      0.0077,
+      0.0072,
+      0.0044,
+      0.0041,
+      0.0101
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.7506,
+      0.0134,
+      0.1285,
+      0.021,
+      0.0865
+     ],
+     [
+      0.2736,
+      0.0271,
+      0.3352,
+      0.0294,
+      0.3347
+     ],
+     [
+      0.0991,
+      0.0114,
+      0.7415,
+      0.0628,
+      0.0851
+     ],
+     [
+      0.064,
+      0.0097,
+      0.3342,
+      0.5625,
+      0.0297
+     ],
+     [
+      0.1266,
+      0.013,
+      0.3168,
+      0.022,
+      0.5216
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0201,
+      0.0014,
+      0.0094,
+      0.0022,
+      0.0106
+     ],
+     [
+      0.0276,
+      0.0034,
+      0.0129,
+      0.0033,
+      0.0227
+     ],
+     [
+      0.0103,
+      0.0018,
+      0.0042,
+      0.0053,
+      0.0086
+     ],
+     [
+      0.0058,
+      0.0014,
+      0.0202,
+      0.0207,
+      0.0061
+     ],
+     [
+      0.0134,
+      0.0036,
+      0.0173,
+      0.0028,
+      0.0142
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6252,
+      0.6379
+     ],
+     "balanced_accuracy": [
+      0.5155,
+      0.5258
+     ],
+     "macro_f1": [
+      0.475,
+      0.4857
+     ],
+     "kappa": [
+      0.43,
+      0.4472
+     ],
+     "f1_per_class": [
+      [
+       0.6275,
+       0.6501
+      ],
+      [
+       0.0437,
+       0.0515
+      ],
+      [
+       0.7509,
+       0.7615
+      ],
+      [
+       0.4769,
+       0.5055
+      ],
+      [
+       0.4582,
+       0.4793
+      ]
+     ]
+    },
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     12.1,
+     9.0,
+     8.1,
+     10.3,
+     7.4
+    ]
+   },
+   "xgb_cw": {
+    "accuracy": [
+     0.6128,
+     0.0041
+    ],
+    "balanced_accuracy": [
+     0.6146,
+     0.0028
+    ],
+    "macro_f1": [
+     0.5476,
+     0.0034
+    ],
+    "kappa": [
+     0.4648,
+     0.0048
+    ],
+    "precision": [
+     [
+      0.6476,
+      0.2361,
+      0.8747,
+      0.3698,
+      0.5076
+     ],
+     [
+      0.0231,
+      0.0039,
+      0.0036,
+      0.0035,
+      0.0229
+     ]
+    ],
+    "recall": [
+     [
+      0.7604,
+      0.3647,
+      0.6055,
+      0.7718,
+      0.5705
+     ],
+     [
+      0.0181,
+      0.0133,
+      0.0069,
+      0.0108,
+      0.0175
+     ]
+    ],
+    "f1": [
+     [
+      0.6992,
+      0.2865,
+      0.7156,
+      0.5,
+      0.5368
+     ],
+     [
+      0.0156,
+      0.0052,
+      0.0048,
+      0.0043,
+      0.011
+     ]
+    ],
+    "auc": [
+     [
+      0.9267,
+      0.7619,
+      0.866,
+      0.9252,
+      0.8618
+     ],
+     [
+      0.0049,
+      0.0042,
+      0.0028,
+      0.0047,
+      0.0052
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.7604,
+      0.1289,
+      0.0543,
+      0.0214,
+      0.0351
+     ],
+     [
+      0.1796,
+      0.3647,
+      0.1588,
+      0.04,
+      0.2569
+     ],
+     [
+      0.0711,
+      0.1198,
+      0.6055,
+      0.1233,
+      0.0803
+     ],
+     [
+      0.0498,
+      0.0476,
+      0.1173,
+      0.7718,
+      0.0135
+     ],
+     [
+      0.0807,
+      0.2097,
+      0.1085,
+      0.0305,
+      0.5705
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0181,
+      0.0099,
+      0.0038,
+      0.0005,
+      0.0053
+     ],
+     [
+      0.018,
+      0.0133,
+      0.0053,
+      0.0008,
+      0.0249
+     ],
+     [
+      0.0086,
+      0.0071,
+      0.0069,
+      0.0028,
+      0.0105
+     ],
+     [
+      0.0048,
+      0.0038,
+      0.0085,
+      0.0108,
+      0.0026
+     ],
+     [
+      0.008,
+      0.0159,
+      0.006,
+      0.0018,
+      0.0175
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6063,
+      0.6195
+     ],
+     "balanced_accuracy": [
+      0.6087,
+      0.6203
+     ],
+     "macro_f1": [
+      0.5414,
+      0.5539
+     ],
+     "kappa": [
+      0.4567,
+      0.4731
+     ],
+     "f1_per_class": [
+      [
+       0.6878,
+       0.7093
+      ],
+      [
+       0.2811,
+       0.2926
+      ],
+      [
+       0.7091,
+       0.7221
+      ],
+      [
+       0.4875,
+       0.5136
+      ],
+      [
+       0.5257,
+       0.5467
+      ]
+     ]
+    },
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     35.2,
+     38.2,
+     41.8,
+     39.3,
+     36.2
+    ]
+   },
+   "lgbm_cw": {
+    "accuracy": [
+     0.6127,
+     0.004
+    ],
+    "balanced_accuracy": [
+     0.6143,
+     0.0028
+    ],
+    "macro_f1": [
+     0.5479,
+     0.0033
+    ],
+    "kappa": [
+     0.4647,
+     0.0048
+    ],
+    "precision": [
+     [
+      0.6472,
+      0.2345,
+      0.8749,
+      0.3728,
+      0.5078
+     ],
+     [
+      0.0228,
+      0.004,
+      0.0036,
+      0.0042,
+      0.0221
+     ]
+    ],
+    "recall": [
+     [
+      0.7597,
+      0.3657,
+      0.6054,
+      0.7698,
+      0.5708
+     ],
+     [
+      0.0181,
+      0.0124,
+      0.0064,
+      0.0113,
+      0.0164
+     ]
+    ],
+    "f1": [
+     [
+      0.6987,
+      0.2857,
+      0.7156,
+      0.5023,
+      0.537
+     ],
+     [
+      0.0154,
+      0.0047,
+      0.0046,
+      0.0044,
+      0.0107
+     ]
+    ],
+    "auc": [
+     [
+      0.9266,
+      0.7611,
+      0.866,
+      0.9246,
+      0.8617
+     ],
+     [
+      0.0051,
+      0.0038,
+      0.0029,
+      0.0045,
+      0.0051
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.7597,
+      0.1295,
+      0.0539,
+      0.0212,
+      0.0356
+     ],
+     [
+      0.1785,
+      0.3657,
+      0.1587,
+      0.0393,
+      0.2577
+     ],
+     [
+      0.0714,
+      0.122,
+      0.6054,
+      0.1214,
+      0.0799
+     ],
+     [
+      0.0501,
+      0.0484,
+      0.1179,
+      0.7698,
+      0.0138
+     ],
+     [
+      0.0809,
+      0.2102,
+      0.1079,
+      0.0301,
+      0.5708
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0181,
+      0.0097,
+      0.0038,
+      0.0009,
+      0.005
+     ],
+     [
+      0.0174,
+      0.0124,
+      0.0054,
+      0.0004,
+      0.0234
+     ],
+     [
+      0.0085,
+      0.0075,
+      0.0064,
+      0.0033,
+      0.01
+     ],
+     [
+      0.0051,
+      0.0036,
+      0.009,
+      0.0113,
+      0.003
+     ],
+     [
+      0.0084,
+      0.0154,
+      0.0062,
+      0.0019,
+      0.0164
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6062,
+      0.6192
+     ],
+     "balanced_accuracy": [
+      0.6086,
+      0.6201
+     ],
+     "macro_f1": [
+      0.5422,
+      0.5538
+     ],
+     "kappa": [
+      0.4566,
+      0.473
+     ],
+     "f1_per_class": [
+      [
+       0.6885,
+       0.7094
+      ],
+      [
+       0.2801,
+       0.291
+      ],
+      [
+       0.709,
+       0.7221
+      ],
+      [
+       0.4894,
+       0.5157
+      ],
+      [
+       0.5266,
+       0.5468
+      ]
+     ]
+    },
+    "feats_per_fold": [
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "petrosian",
+      "alpha_std",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "beta_n25",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "hjorthmobility",
+      "approxen",
+      "higuchi",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "permen",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "alpha_n5",
+      "theta_n25",
+      "hjorthcomplexity",
+      "katz",
+      "theta_n75",
+      "beta_rms",
+      "delta_rms",
+      "beta_n25",
+      "beta_n75",
+      "beta_std"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "petrosian",
+      "dfa",
+      "alpha_n25",
+      "spectral_welch",
+      "alpha_n5",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "theta_n25",
+      "hjorthcomplexity",
+      "beta_n25",
+      "beta_rms",
+      "beta_n75",
+      "beta_std",
+      "delta_rms",
+      "katz"
+     ],
+     [
+      "sampen",
+      "theta_rms",
+      "higuchi",
+      "hjorthmobility",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "permen",
+      "dfa",
+      "petrosian",
+      "spectral_welch",
+      "alpha_n25",
+      "theta_n5",
+      "alpha_n75",
+      "theta_n75",
+      "hjorthcomplexity",
+      "theta_n25",
+      "beta_n25",
+      "beta_rms",
+      "delta_rms",
+      "katz",
+      "beta_std",
+      "beta_n75",
+      "theta_var"
+     ],
+     [
+      "hjorthmobility",
+      "higuchi",
+      "approxen",
+      "theta_rms",
+      "alpha_rms",
+      "theta_std",
+      "alpha_std",
+      "petrosian",
+      "dfa",
+      "spectral_welch",
+      "theta_n5",
+      "alpha_n5",
+      "alpha_n75",
+      "alpha_n25",
+      "theta_n25",
+      "katz",
+      "hjorthcomplexity",
+      "theta_n75",
+      "beta_rms",
+      "beta_n25",
+      "beta_n75",
+      "delta_rms",
+      "beta_std",
+      "beta_zerocrossing"
+     ]
+    ],
+    "seconds_per_fold": [
+     51.5,
+     46.4,
+     59.6,
+     54.4,
+     47.5
+    ]
+   },
+   "rf_full_legacy_grouped": {
+    "accuracy": [
+     0.6448,
+     0.0038
+    ],
+    "balanced_accuracy": [
+     0.5902,
+     0.0038
+    ],
+    "macro_f1": [
+     0.5568,
+     0.0031
+    ],
+    "kappa": [
+     0.4829,
+     0.0049
+    ],
+    "precision": [
+     [
+      0.6309,
+      0.2533,
+      0.8297,
+      0.4705,
+      0.4941
+     ],
+     [
+      0.0199,
+      0.0058,
+      0.0038,
+      0.0087,
+      0.0169
+     ]
+    ],
+    "recall": [
+     [
+      0.764,
+      0.2783,
+      0.6963,
+      0.6559,
+      0.5566
+     ],
+     [
+      0.0185,
+      0.0143,
+      0.0069,
+      0.0214,
+      0.0182
+     ]
+    ],
+    "f1": [
+     [
+      0.6909,
+      0.265,
+      0.7571,
+      0.5477,
+      0.5231
+     ],
+     [
+      0.0148,
+      0.0073,
+      0.004,
+      0.0062,
+      0.0097
+     ]
+    ],
+    "auc": [
+     [
+      0.9224,
+      0.756,
+      0.852,
+      0.913,
+      0.8525
+     ],
+     [
+      0.005,
+      0.0054,
+      0.0031,
+      0.0047,
+      0.005
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.764,
+      0.0923,
+      0.0989,
+      0.0102,
+      0.0346
+     ],
+     [
+      0.2039,
+      0.2783,
+      0.2324,
+      0.0206,
+      0.2648
+     ],
+     [
+      0.0733,
+      0.0775,
+      0.6963,
+      0.0702,
+      0.0827
+     ],
+     [
+      0.0519,
+      0.027,
+      0.2495,
+      0.6559,
+      0.0157
+     ],
+     [
+      0.0941,
+      0.1685,
+      0.1639,
+      0.0168,
+      0.5566
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0185,
+      0.0072,
+      0.0069,
+      0.0007,
+      0.0052
+     ],
+     [
+      0.0164,
+      0.0143,
+      0.0074,
+      0.0005,
+      0.0252
+     ],
+     [
+      0.0084,
+      0.006,
+      0.0069,
+      0.0048,
+      0.0073
+     ],
+     [
+      0.0041,
+      0.0017,
+      0.0224,
+      0.0214,
+      0.0027
+     ],
+     [
+      0.0065,
+      0.0176,
+      0.0073,
+      0.0014,
+      0.0182
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6384,
+      0.6509
+     ],
+     "balanced_accuracy": [
+      0.5838,
+      0.5964
+     ],
+     "macro_f1": [
+      0.5503,
+      0.5627
+     ],
+     "kappa": [
+      0.4739,
+      0.4913
+     ],
+     "f1_per_class": [
+      [
+       0.6808,
+       0.7018
+      ],
+      [
+       0.2592,
+       0.2709
+      ],
+      [
+       0.7518,
+       0.7624
+      ],
+      [
+       0.534,
+       0.56
+      ],
+      [
+       0.5132,
+       0.5333
+      ]
+     ]
+    },
+    "params_per_fold": [
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     }
+    ],
+    "leaf_classes_per_fold": [
+     [
+      1132486,
+      923269,
+      2044499,
+      487346,
+      839904
+     ],
+     [
+      1137165,
+      934005,
+      2044862,
+      481602,
+      838351
+     ],
+     [
+      1120618,
+      920567,
+      2028958,
+      479067,
+      832316
+     ],
+     [
+      1164522,
+      943015,
+      2108906,
+      492460,
+      852387
+     ],
+     [
+      1140594,
+      926855,
+      2058665,
+      490166,
+      846922
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "higuchi": 0.1114,
+      "hjorthcomplexity": 0.0541,
+      "permen": 0.0721,
+      "beta_meancrossing": 0.0229,
+      "beta_zerocrossing": 0.0218,
+      "petrosian": 0.0684,
+      "sampen": 0.0728,
+      "dfa": 0.0652,
+      "katz": 0.0314,
+      "spectral_welch": 0.0664,
+      "alpha_n75": 0.0246,
+      "alpha_n25": 0.0255,
+      "beta_n75": 0.0171,
+      "approxen": 0.0828,
+      "hjorthmobility": 0.094,
+      "beta_n25": 0.0181,
+      "delta_zerocrossing": 0.0139,
+      "delta_n25": 0.0233,
+      "alpha_zerocrossing": 0.0168,
+      "delta_n75": 0.0227,
+      "alpha_meancrossing": 0.0161,
+      "theta_n75": 0.0283,
+      "beta_n5": 0.0303
+     },
+     {
+      "higuchi": 0.1115,
+      "hjorthcomplexity": 0.0546,
+      "permen": 0.0731,
+      "beta_meancrossing": 0.0229,
+      "beta_zerocrossing": 0.0213,
+      "petrosian": 0.0556,
+      "sampen": 0.072,
+      "dfa": 0.071,
+      "katz": 0.0333,
+      "spectral_welch": 0.0648,
+      "alpha_n75": 0.0249,
+      "alpha_n25": 0.0258,
+      "beta_n75": 0.0173,
+      "approxen": 0.0816,
+      "hjorthmobility": 0.0996,
+      "beta_n25": 0.0181,
+      "delta_zerocrossing": 0.0141,
+      "delta_n25": 0.0233,
+      "alpha_zerocrossing": 0.0169,
+      "delta_n75": 0.0225,
+      "alpha_meancrossing": 0.0163,
+      "theta_n75": 0.0287,
+      "beta_n5": 0.0307
+     },
+     {
+      "higuchi": 0.1166,
+      "hjorthcomplexity": 0.0463,
+      "permen": 0.0707,
+      "beta_meancrossing": 0.0222,
+      "beta_zerocrossing": 0.0211,
+      "petrosian": 0.0617,
+      "sampen": 0.0642,
+      "dfa": 0.0685,
+      "katz": 0.0326,
+      "spectral_welch": 0.0682,
+      "alpha_n75": 0.0249,
+      "alpha_n25": 0.0259,
+      "beta_n75": 0.0171,
+      "approxen": 0.088,
+      "hjorthmobility": 0.101,
+      "beta_n25": 0.0181,
+      "delta_zerocrossing": 0.0142,
+      "delta_n25": 0.0237,
+      "alpha_zerocrossing": 0.0169,
+      "delta_n75": 0.0223,
+      "alpha_meancrossing": 0.0163,
+      "theta_n75": 0.029,
+      "beta_n5": 0.0306
+     },
+     {
+      "higuchi": 0.1152,
+      "hjorthcomplexity": 0.0517,
+      "permen": 0.072,
+      "beta_meancrossing": 0.0235,
+      "beta_zerocrossing": 0.0216,
+      "petrosian": 0.0612,
+      "sampen": 0.074,
+      "dfa": 0.0652,
+      "katz": 0.0376,
+      "spectral_welch": 0.0617,
+      "alpha_n75": 0.0245,
+      "alpha_n25": 0.0253,
+      "beta_n75": 0.0172,
+      "approxen": 0.0864,
+      "hjorthmobility": 0.0927,
+      "beta_n25": 0.0182,
+      "delta_zerocrossing": 0.0139,
+      "delta_n25": 0.0235,
+      "alpha_zerocrossing": 0.0171,
+      "delta_n75": 0.0224,
+      "alpha_meancrossing": 0.0165,
+      "theta_n75": 0.0285,
+      "beta_n5": 0.0301
+     },
+     {
+      "higuchi": 0.1187,
+      "hjorthcomplexity": 0.0529,
+      "permen": 0.0691,
+      "beta_meancrossing": 0.0236,
+      "beta_zerocrossing": 0.0217,
+      "petrosian": 0.0665,
+      "sampen": 0.0644,
+      "dfa": 0.0626,
+      "katz": 0.0353,
+      "spectral_welch": 0.0668,
+      "alpha_n75": 0.0246,
+      "alpha_n25": 0.0255,
+      "beta_n75": 0.0171,
+      "approxen": 0.0818,
+      "hjorthmobility": 0.0984,
+      "beta_n25": 0.0182,
+      "delta_zerocrossing": 0.0142,
+      "delta_n25": 0.0237,
+      "alpha_zerocrossing": 0.0167,
+      "delta_n75": 0.0227,
+      "alpha_meancrossing": 0.0163,
+      "theta_n75": 0.0286,
+      "beta_n5": 0.0306
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "higuchi",
+      "hjorthcomplexity",
+      "permen",
+      "beta_meancrossing",
+      "beta_zerocrossing",
+      "petrosian",
+      "sampen",
+      "dfa",
+      "katz",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_n25",
+      "beta_n75",
+      "approxen",
+      "hjorthmobility",
+      "beta_n25",
+      "delta_zerocrossing",
+      "delta_n25",
+      "alpha_zerocrossing",
+      "delta_n75",
+      "alpha_meancrossing",
+      "theta_n75",
+      "beta_n5"
+     ],
+     [
+      "higuchi",
+      "hjorthcomplexity",
+      "permen",
+      "beta_meancrossing",
+      "beta_zerocrossing",
+      "petrosian",
+      "sampen",
+      "dfa",
+      "katz",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_n25",
+      "beta_n75",
+      "approxen",
+      "hjorthmobility",
+      "beta_n25",
+      "delta_zerocrossing",
+      "delta_n25",
+      "alpha_zerocrossing",
+      "delta_n75",
+      "alpha_meancrossing",
+      "theta_n75",
+      "beta_n5"
+     ],
+     [
+      "higuchi",
+      "hjorthcomplexity",
+      "permen",
+      "beta_meancrossing",
+      "beta_zerocrossing",
+      "petrosian",
+      "sampen",
+      "dfa",
+      "katz",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_n25",
+      "beta_n75",
+      "approxen",
+      "hjorthmobility",
+      "beta_n25",
+      "delta_zerocrossing",
+      "delta_n25",
+      "alpha_zerocrossing",
+      "delta_n75",
+      "alpha_meancrossing",
+      "theta_n75",
+      "beta_n5"
+     ],
+     [
+      "higuchi",
+      "hjorthcomplexity",
+      "permen",
+      "beta_meancrossing",
+      "beta_zerocrossing",
+      "petrosian",
+      "sampen",
+      "dfa",
+      "katz",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_n25",
+      "beta_n75",
+      "approxen",
+      "hjorthmobility",
+      "beta_n25",
+      "delta_zerocrossing",
+      "delta_n25",
+      "alpha_zerocrossing",
+      "delta_n75",
+      "alpha_meancrossing",
+      "theta_n75",
+      "beta_n5"
+     ],
+     [
+      "higuchi",
+      "hjorthcomplexity",
+      "permen",
+      "beta_meancrossing",
+      "beta_zerocrossing",
+      "petrosian",
+      "sampen",
+      "dfa",
+      "katz",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_n25",
+      "beta_n75",
+      "approxen",
+      "hjorthmobility",
+      "beta_n25",
+      "delta_zerocrossing",
+      "delta_n25",
+      "alpha_zerocrossing",
+      "delta_n75",
+      "alpha_meancrossing",
+      "theta_n75",
+      "beta_n5"
+     ]
+    ],
+    "seconds_per_fold": [
+     92.0,
+     92.6,
+     89.8,
+     87.9,
+     90.0
+    ]
+   },
+   "rf_full_legacy_epoch": {
+    "accuracy": [
+     0.6499,
+     0.0014
+    ],
+    "balanced_accuracy": [
+     0.5968,
+     0.0017
+    ],
+    "macro_f1": [
+     0.563,
+     0.0017
+    ],
+    "kappa": [
+     0.4902,
+     0.002
+    ],
+    "precision": [
+     [
+      0.6377,
+      0.2597,
+      0.8328,
+      0.4754,
+      0.5004
+     ],
+     [
+      0.0017,
+      0.0011,
+      0.0015,
+      0.0032,
+      0.0029
+     ]
+    ],
+    "recall": [
+     [
+      0.7666,
+      0.286,
+      0.6999,
+      0.665,
+      0.5667
+     ],
+     [
+      0.0014,
+      0.0024,
+      0.0016,
+      0.0024,
+      0.0044
+     ]
+    ],
+    "f1": [
+     [
+      0.6962,
+      0.2722,
+      0.7606,
+      0.5545,
+      0.5315
+     ],
+     [
+      0.0012,
+      0.0015,
+      0.0012,
+      0.0027,
+      0.0033
+     ]
+    ],
+    "auc": [
+     [
+      0.925,
+      0.7635,
+      0.8559,
+      0.9171,
+      0.8598
+     ],
+     [
+      0.0003,
+      0.0014,
+      0.0009,
+      0.001,
+      0.0022
+     ]
+    ],
+    "cm_row_norm_mean": [
+     [
+      0.7666,
+      0.0927,
+      0.097,
+      0.0101,
+      0.0336
+     ],
+     [
+      0.1999,
+      0.286,
+      0.2317,
+      0.0203,
+      0.2621
+     ],
+     [
+      0.071,
+      0.0774,
+      0.6999,
+      0.0698,
+      0.082
+     ],
+     [
+      0.0511,
+      0.0266,
+      0.2417,
+      0.665,
+      0.0156
+     ],
+     [
+      0.0915,
+      0.1646,
+      0.1605,
+      0.0168,
+      0.5667
+     ]
+    ],
+    "cm_row_norm_sd": [
+     [
+      0.0014,
+      0.0011,
+      0.0013,
+      0.0004,
+      0.0011
+     ],
+     [
+      0.0017,
+      0.0024,
+      0.0038,
+      0.001,
+      0.0024
+     ],
+     [
+      0.0003,
+      0.0009,
+      0.0016,
+      0.0007,
+      0.0006
+     ],
+     [
+      0.0005,
+      0.0013,
+      0.0022,
+      0.0024,
+      0.0007
+     ],
+     [
+      0.002,
+      0.0022,
+      0.0034,
+      0.0009,
+      0.0044
+     ]
+    ],
+    "ci95": {
+     "accuracy": [
+      0.6439,
+      0.6553
+     ],
+     "balanced_accuracy": [
+      0.5908,
+      0.603
+     ],
+     "macro_f1": [
+      0.5569,
+      0.5684
+     ],
+     "kappa": [
+      0.4818,
+      0.4978
+     ],
+     "f1_per_class": [
+      [
+       0.6848,
+       0.7064
+      ],
+      [
+       0.2662,
+       0.2781
+      ],
+      [
+       0.7554,
+       0.7653
+      ],
+      [
+       0.5404,
+       0.567
+      ],
+      [
+       0.5221,
+       0.5409
+      ]
+     ]
+    },
+    "params_per_fold": [
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     },
+     {
+      "max_depth": 20,
+      "class_weight": "balanced_subsample"
+     }
+    ],
+    "leaf_classes_per_fold": [
+     [
+      1154411,
+      940697,
+      2088748,
+      491182,
+      851971
+     ],
+     [
+      1126542,
+      927693,
+      2063865,
+      488577,
+      846517
+     ],
+     [
+      1147605,
+      938016,
+      2060431,
+      490411,
+      851450
+     ],
+     [
+      1136905,
+      927803,
+      2058220,
+      490639,
+      837383
+     ],
+     [
+      1135830,
+      932870,
+      2048567,
+      482371,
+      845443
+     ]
+    ],
+    "importances_per_fold": [
+     {
+      "higuchi": 0.1192,
+      "hjorthcomplexity": 0.0545,
+      "permen": 0.0715,
+      "beta_meancrossing": 0.0236,
+      "beta_zerocrossing": 0.0212,
+      "petrosian": 0.0617,
+      "sampen": 0.0713,
+      "dfa": 0.0679,
+      "katz": 0.0344,
+      "spectral_welch": 0.064,
+      "alpha_n75": 0.0248,
+      "alpha_n25": 0.0255,
+      "beta_n75": 0.0173,
+      "approxen": 0.0778,
+      "hjorthmobility": 0.0944,
+      "beta_n25": 0.0181,
+      "delta_zerocrossing": 0.014,
+      "delta_n25": 0.0236,
+      "alpha_zerocrossing": 0.0167,
+      "delta_n75": 0.0226,
+      "alpha_meancrossing": 0.0166,
+      "theta_n75": 0.0289,
+      "beta_n5": 0.0304
+     },
+     {
+      "higuchi": 0.1255,
+      "hjorthcomplexity": 0.0524,
+      "permen": 0.0738,
+      "beta_meancrossing": 0.0222,
+      "beta_zerocrossing": 0.022,
+      "petrosian": 0.0561,
+      "sampen": 0.0725,
+      "dfa": 0.0656,
+      "katz": 0.0365,
+      "spectral_welch": 0.0621,
+      "alpha_n75": 0.0247,
+      "alpha_n25": 0.0255,
+      "beta_n75": 0.0172,
+      "approxen": 0.082,
+      "hjorthmobility": 0.0918,
+      "beta_n25": 0.018,
+      "delta_zerocrossing": 0.014,
+      "delta_n25": 0.0235,
+      "alpha_zerocrossing": 0.0163,
+      "delta_n75": 0.0224,
+      "alpha_meancrossing": 0.0169,
+      "theta_n75": 0.0287,
+      "beta_n5": 0.0304
+     },
+     {
+      "higuchi": 0.1135,
+      "hjorthcomplexity": 0.0514,
+      "permen": 0.0724,
+      "beta_meancrossing": 0.0233,
+      "beta_zerocrossing": 0.0216,
+      "petrosian": 0.0649,
+      "sampen": 0.0731,
+      "dfa": 0.0659,
+      "katz": 0.0332,
+      "spectral_welch": 0.066,
+      "alpha_n75": 0.0249,
+      "alpha_n25": 0.0256,
+      "beta_n75": 0.0172,
+      "approxen": 0.08,
+      "hjorthmobility": 0.0951,
+      "beta_n25": 0.0183,
+      "delta_zerocrossing": 0.0141,
+      "delta_n25": 0.0237,
+      "alpha_zerocrossing": 0.0169,
+      "delta_n75": 0.0227,
+      "alpha_meancrossing": 0.0169,
+      "theta_n75": 0.029,
+      "beta_n5": 0.0304
+     },
+     {
+      "higuchi": 0.1178,
+      "hjorthcomplexity": 0.0517,
+      "permen": 0.0701,
+      "beta_meancrossing": 0.0242,
+      "beta_zerocrossing": 0.021,
+      "petrosian": 0.067,
+      "sampen": 0.0708,
+      "dfa": 0.0641,
+      "katz": 0.034,
+      "spectral_welch": 0.0632,
+      "alpha_n75": 0.0248,
+      "alpha_n25": 0.0256,
+      "beta_n75": 0.0173,
+      "approxen": 0.0804,
+      "hjorthmobility": 0.097,
+      "beta_n25": 0.0182,
+      "delta_zerocrossing": 0.014,
+      "delta_n25": 0.0236,
+      "alpha_zerocrossing": 0.0165,
+      "delta_n75": 0.0227,
+      "alpha_meancrossing": 0.017,
+      "theta_n75": 0.0286,
+      "beta_n5": 0.0304
+     },
+     {
+      "higuchi": 0.1182,
+      "hjorthcomplexity": 0.0533,
+      "permen": 0.0715,
+      "beta_meancrossing": 0.0224,
+      "beta_zerocrossing": 0.022,
+      "petrosian": 0.0597,
+      "sampen": 0.0716,
+      "dfa": 0.0637,
+      "katz": 0.0353,
+      "spectral_welch": 0.0646,
+      "alpha_n75": 0.0246,
+      "alpha_n25": 0.0255,
+      "beta_n75": 0.017,
+      "approxen": 0.0825,
+      "hjorthmobility": 0.0984,
+      "beta_n25": 0.0179,
+      "delta_zerocrossing": 0.0138,
+      "delta_n25": 0.0236,
+      "alpha_zerocrossing": 0.0168,
+      "delta_n75": 0.0224,
+      "alpha_meancrossing": 0.0161,
+      "theta_n75": 0.0288,
+      "beta_n5": 0.0303
+     }
+    ],
+    "feats_per_fold": [
+     [
+      "higuchi",
+      "hjorthcomplexity",
+      "permen",
+      "beta_meancrossing",
+      "beta_zerocrossing",
+      "petrosian",
+      "sampen",
+      "dfa",
+      "katz",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_n25",
+      "beta_n75",
+      "approxen",
+      "hjorthmobility",
+      "beta_n25",
+      "delta_zerocrossing",
+      "delta_n25",
+      "alpha_zerocrossing",
+      "delta_n75",
+      "alpha_meancrossing",
+      "theta_n75",
+      "beta_n5"
+     ],
+     [
+      "higuchi",
+      "hjorthcomplexity",
+      "permen",
+      "beta_meancrossing",
+      "beta_zerocrossing",
+      "petrosian",
+      "sampen",
+      "dfa",
+      "katz",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_n25",
+      "beta_n75",
+      "approxen",
+      "hjorthmobility",
+      "beta_n25",
+      "delta_zerocrossing",
+      "delta_n25",
+      "alpha_zerocrossing",
+      "delta_n75",
+      "alpha_meancrossing",
+      "theta_n75",
+      "beta_n5"
+     ],
+     [
+      "higuchi",
+      "hjorthcomplexity",
+      "permen",
+      "beta_meancrossing",
+      "beta_zerocrossing",
+      "petrosian",
+      "sampen",
+      "dfa",
+      "katz",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_n25",
+      "beta_n75",
+      "approxen",
+      "hjorthmobility",
+      "beta_n25",
+      "delta_zerocrossing",
+      "delta_n25",
+      "alpha_zerocrossing",
+      "delta_n75",
+      "alpha_meancrossing",
+      "theta_n75",
+      "beta_n5"
+     ],
+     [
+      "higuchi",
+      "hjorthcomplexity",
+      "permen",
+      "beta_meancrossing",
+      "beta_zerocrossing",
+      "petrosian",
+      "sampen",
+      "dfa",
+      "katz",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_n25",
+      "beta_n75",
+      "approxen",
+      "hjorthmobility",
+      "beta_n25",
+      "delta_zerocrossing",
+      "delta_n25",
+      "alpha_zerocrossing",
+      "delta_n75",
+      "alpha_meancrossing",
+      "theta_n75",
+      "beta_n5"
+     ],
+     [
+      "higuchi",
+      "hjorthcomplexity",
+      "permen",
+      "beta_meancrossing",
+      "beta_zerocrossing",
+      "petrosian",
+      "sampen",
+      "dfa",
+      "katz",
+      "spectral_welch",
+      "alpha_n75",
+      "alpha_n25",
+      "beta_n75",
+      "approxen",
+      "hjorthmobility",
+      "beta_n25",
+      "delta_zerocrossing",
+      "delta_n25",
+      "alpha_zerocrossing",
+      "delta_n75",
+      "alpha_meancrossing",
+      "theta_n75",
+      "beta_n5"
+     ]
+    ],
+    "seconds_per_fold": [
+     88.5,
+     88.1,
+     88.2,
+     88.1,
+     90.3
+    ]
+   }
+  }
+ }
+}
