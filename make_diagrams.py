@@ -90,11 +90,11 @@ def fig_hw():
             box(ax, x0 + 0.03, y, 0.12, 0.055, lab, fc=FILL, fs=7.5)
         for y0, y1 in ((0.735, 0.70), (0.645, 0.565)):
             arrow(ax, x0 + 0.06, y0, x0 + 0.06, y1, lw=0.7); arrow(ax, x0 + 0.12, y0, x0 + 0.12, y1, lw=0.7)
-        ax.text(x0 + 0.055, 0.718, 'Data', fontsize=6, style='italic', ha='right'); ax.text(x0 + 0.125, 0.718, 'Addr.', fontsize=6, style='italic')
+        ax.text(x0 + 0.055, 0.718, 'Data', fontsize=6.5, style='italic', ha='right'); ax.text(x0 + 0.125, 0.718, 'Addr.', fontsize=6.5, style='italic')
         vdots(ax, x0 + 0.09, 0.605)
         arrow(ax, x0 + 0.09, 0.90, x0 + 0.09, 0.79, lw=0.8)
         arrow(ax, x0 + 0.09, 0.51, x0 + 0.09, 0.40, lw=0.8)
-        ax.text(x0 + 0.095, 0.44, 'Class [2:0]', fontsize=6.5, style='italic')
+        ax.text(x0 + 0.095, 0.44, 'Class [2:0]', fontsize=7, style='italic')
     ax.text(0.615, 0.66, '• • •', fontsize=14, ha='center', va='center')
     box(ax, 0.20, 0.27, 0.60, 0.12, '', fc=FILL)
     ax.text(0.5, 0.355, 'Class counters (one per stage)', fontsize=8, ha='center')
@@ -160,14 +160,14 @@ def fig_tree():
 # ---------------------------------------------------------------- Fig. 8: deployment stages (match the text)
 def fig_stages():
     fig, ax = canvas(3.45, 2.1)
-    S = ['Train RF\n(10 trees,\ndepth 9)', 'Complete trees\n(1,023 nodes)', 'Encode nodes\n(64-bit, .mif)', 'Features to\n58-bit fixed point',
-         'RTL design\n(Verilog)', 'RTL simulation vs.\nsoftware model', 'Synthesis, P&R,\ntiming (Quartus)', 'On-board demo\n(DE2-115, 2022)']
+    S = ['Train RF\n(10 trees,\ndepth 9)', 'Complete\ntrees (1,023\nnodes)', 'Encode\nnodes (64-bit,\n.mif)', 'Features to\n58-bit fixed\npoint',
+         'RTL design\n(Verilog)', 'RTL\nsimulation vs.\nsoftware model', 'Synthesis,\nP&R, timing\n(Quartus)', 'On-board\ndemo (DE2-115,\n2022)']
     w, h = 0.215, 0.30
     for k, s in enumerate(S):
         row, col = divmod(k, 4)
         x = 0.02 + col * 0.245; y = 0.56 if row == 0 else 0.08
-        box(ax, x, y, w, h, s, fc=DARK if k in (5, 6) else FILL, color='white' if k in (5, 6) else INK, fs=6.3, r=0.02)
-        ax.text(x + 0.02, y + h - 0.04, str(k + 1), color='white', fontsize=5.5, ha='center', va='center', fontweight='bold',
+        box(ax, x, y, w, h, s, fc=DARK if k in (5, 6) else FILL, color='white' if k in (5, 6) else INK, fs=7, r=0.02)
+        ax.text(x + 0.02, y + h - 0.04, str(k + 1), color='white', fontsize=6.5, ha='center', va='center', fontweight='bold',
                 bbox=dict(boxstyle='circle,pad=0.18', fc=INK, ec=INK))
         if col < 3:
             arrow(ax, x + w, y + h / 2, x + 0.245, y + h / 2, lw=0.9, ms=6)
