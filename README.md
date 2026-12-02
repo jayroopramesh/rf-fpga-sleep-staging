@@ -14,7 +14,7 @@ Code accompanying *"An Interpretable Random Forest FPGA Accelerator for Single-C
 | `time_inference.py` | Software timing baselines: per-epoch feature extraction (`extract_features.py`), the high-pass filter per epoch, and RF inference. |
 | `export_and_sim.py` | Exports the hardware RF to the FPGA node-ROM format (`rtl/mif`). Verifies the RTL in Icarus Verilog against a bit-accurate software model on held-out epochs. |
 | `wave_sim.py` | Waveform figure of the RTL simulation. |
-| `rtl/` | Verilog design (Intel Cyclone IV E EP4CE115F29C7, Quartus Prime 18.0 Lite), timing constraints, a behavioural ROM model for simulation (`Memory_sim.v`), and the node-ROM images of the published model (`rtl/mif`). |
+| `rtl/` | Verilog design (Intel Cyclone IV E EP4CE115F29C7, Quartus Prime 18.0 Lite), timing constraints, a behavioural ROM model for simulation (`Memory_sim.v`), and the node-ROM images of the published model (`rtl/mif`). Intel-generated IP is not included: generate the `Memory` ROM (RAM: 1-PORT, ports as in `Memory_sim.v`) and the `SRAM` controller in Quartus Prime. |
 | `results/` | Aggregate results and figures reported in the paper. No participant-level data is included. |
 
 ## Data
