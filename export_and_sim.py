@@ -4,7 +4,7 @@ Encoding (matches TreeLevel.v / Tree.v):
   node word (64 bit): bit63 done | bits62:58 feature index (0..25) | bits57:0 threshold   (internal node)
                       bit63 done=1 | bits62:60 class (1..5, Wake=1)                      (leaf)
   address:  level-m node k has global address a = 2^m - 1 + k; children 2a+1 (x <= t) and 2a+2 (x > t).
-  features: 58-bit UNSIGNED fixed point, 28 fractional bits. Standardized features can be negative, so both
+  features: 58-bit UNSIGNED fixed point, 28 fractional bits. Some features (e.g. sub-band means) are negative, so both
             features and thresholds are offset by +2^29 before encoding (order-preserving; the RTL comparator is
             unsigned). Leaves shallower than depth 9 are replicated down to level 9 (tree completion).
 
@@ -111,7 +111,7 @@ module tb;
   reg clk = 0, reset = 0; reg [1507:0] Data = 0; wire [2:0] class_label;
   reg [1507:0] vecs [0:{N_TEST - 1}]; integer i, fo;
   RandomForest dut(.Data(Data), .clk(clk), .reset(reset), .class_label(class_label));
-  always #4.35 clk = ~clk;   // 114.92 MHz
+  always #4.35 clk = ~clk;   // functional simulation; results are counted in cycles
   initial begin
     $readmemb("vectors.bin", vecs); fo = $fopen("rtl_out.txt", "w");
     #20 reset = 1;

@@ -5,6 +5,7 @@ import numpy as np
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
+from labels import disp
 
 plt.rcParams.update({'font.family': 'serif', 'font.serif': ['Times New Roman', 'Times', 'DejaVu Serif'],
                      'pdf.fonttype': 42, 'ps.fonttype': 42, 'font.size': 8, 'mathtext.fontset': 'stix'})
@@ -45,19 +46,19 @@ def fig_pipeline():
     # (1) preprocessing
     ax.text(0.03, 0.885, '1  Preprocessing', fontsize=8.5, fontweight='bold')
     box(ax, 0.03, 0.70, 0.20, 0.15, 'C3 EEG (WSC PSG)\n1,121 participants,\n2,531 recordings')
-    box(ax, 0.03, 0.47, 0.20, 0.17, 'Resample to 100 Hz;\nzero-phase IIR filter\n0.2–49 Hz')
+    box(ax, 0.03, 0.47, 0.20, 0.17, 'Zero-phase FIR\nhigh-pass filter, 1 Hz')
     box(ax, 0.03, 0.33, 0.20, 0.10, '30-s epochs, scored\nW / N1 / N2 / N3+N4 / REM', fs=7.2)
     arrow(ax, 0.13, 0.70, 0.13, 0.64); arrow(ax, 0.13, 0.47, 0.13, 0.43)
     # (2) features
     ax.text(0.27, 0.885, '2  Feature extraction', fontsize=8.5, fontweight='bold')
     box(ax, 0.27, 0.62, 0.21, 0.23, 'db4 DWT (6 levels)\nCA6, CD6, CD5, CD4\n→ sub-band statistics\n(crossings, percentiles,\nmean, SD, RMS, …)', fs=7.4)
-    box(ax, 0.27, 0.37, 0.21, 0.21, 'Non-linear measures\nWelch energy, ApEn,\nSampEn, PermEn, Petrosian,\nHjorth, DFA, Katz,\nHiguchi, LZC', fs=7.4)
+    box(ax, 0.27, 0.37, 0.21, 0.21, 'Non-linear measures\nWelch entropy, ApEn,\nSampEn, PermEn, Petrosian,\nHjorth, DFA, Katz,\nHiguchi, LZC', fs=7.4)
     arrow(ax, 0.23, 0.38, 0.27, 0.47); arrow(ax, 0.23, 0.38, 0.27, 0.70)
     # (3) CV
     ax.text(0.52, 0.885, '3  Subject-level 5-fold CV', fontsize=8.5, fontweight='bold')
     box(ax, 0.52, 0.78, 0.21, 0.08, 'Folds grouped by participant', fs=7.4, fc=ACC)
     box(ax, 0.52, 0.64, 0.21, 0.11, 'Feature ranking on training\nfolds only (ET + MI, |r| ≤ 0.95)\n→ top 24 of 55', fs=7.2)
-    box(ax, 0.52, 0.535, 0.21, 0.075, 'Standardization (fit on train)', fs=7.4)
+    box(ax, 0.52, 0.535, 0.21, 0.075, 'Tuning on inner grouped split', fs=7.4)
     box(ax, 0.52, 0.415, 0.21, 0.10, 'Random forest\nfull: 75 trees\nhardware: 10 trees, depth 9', fs=7.0, fc=DARK, color='white')
     box(ax, 0.52, 0.33, 0.21, 0.065, 'Evaluation on held-out participants', fs=7.2)
     for y0, y1 in ((0.78, 0.75), (0.64, 0.61), (0.535, 0.51), (0.42, 0.395)):
@@ -67,7 +68,7 @@ def fig_pipeline():
     box(ax, 0.30, 0.05, 0.43, 0.18, 'Fixed-point export\ntrees completed to 10 levels → 64-bit node ROMs (.mif)\nfeatures → 58-bit fixed point (offset $2^{29}$) → board SRAM', fs=7.2, fc=ACC)
     arrow(ax, 0.625, 0.33, 0.625, 0.23)
     box(ax, 0.80, 0.60, 0.17, 0.22, 'SRAM → feature\nconcatenator\n(1,508-bit vector)', fs=7.4)
-    box(ax, 0.80, 0.33, 0.17, 0.24, '10 pipelined trees\n→ vote counters\n→ majority voter\n(11-cycle latency,\n114.92 MHz)', fs=7.4, fc=DARK, color='white')
+    box(ax, 0.80, 0.33, 0.17, 0.24, '10 pipelined trees\n→ vote counters\n→ majority voter\n(11-cycle latency,\n14.02 MHz)', fs=7.4, fc=DARK, color='white')
     box(ax, 0.80, 0.08, 0.17, 0.15, 'Sleep stage\nW / N1 / N2 /\nN3+N4 / REM', fs=7.6, fc=ACC)
     arrow(ax, 0.73, 0.14, 0.80, 0.68); arrow(ax, 0.885, 0.60, 0.885, 0.57); arrow(ax, 0.885, 0.33, 0.885, 0.23)
     save(fig, 'fig_pipeline')
@@ -120,7 +121,7 @@ def fig_tree():
         c = cls(n)
         if L[n] == -1:
             return f'node #{n}\nsamples = {t.n_node_samples[n]:,}\nclass = {NAMES[c]}'
-        return f'node #{n}\n{feats[t.feature[n]]} ≤ {t.threshold[n]:.4g}\nsamples = {t.n_node_samples[n]:,}\nclass = {NAMES[c]}'
+        return f'node #{n}\n{disp(feats[t.feature[n]])} ≤ {t.threshold[n]:.4g}\nsamples = {t.n_node_samples[n]:,}\nclass = {NAMES[c]}'
     fig, ax = canvas(7.16, 3.7)
     levels = [[0], [L[0], Rr[0]], [L[L[0]], Rr[L[0]], L[Rr[0]], Rr[Rr[0]]]]
     ys = [0.86, 0.66, 0.46]; w, h = 0.17, 0.12
